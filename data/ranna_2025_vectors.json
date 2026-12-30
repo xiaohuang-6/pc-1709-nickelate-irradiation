@@ -1,0 +1,69 @@
+{
+  "source": "Ranna et al., Phys. Rev. Lett. 135, 126501 (2025), arXiv:2506.09543v1 (CC BY 4.0); DOI 10.1103/7lqb-pjkm",
+  "extraction_method": "Exact vector-coordinate extraction from matplotlib Form XObjects in arXiv:2506.09543v1 (Fig. S8 obj 497 cross-checked against Fig. 2 obj 491, Fig. 3 obj 492, and Fig. S6a obj 495 to < 1e-3).",
+  "units": {
+    "dose": "C/cm^2 (2.5 MeV electrons at ~22 K)",
+    "Tc": "K (50% of normal-state linear fit; 0.0 denotes censored Tc < 0.4 K)",
+    "rho0": "mOhm*cm (residual resistivity at lower bound of 5 K linear fit window)",
+    "slope_dRdT": "1e-4 mOhm*cm/K (normal-state T-linear slope)",
+    "delta_Tc_fwhm": "K (FWHM of d rho/dT; null where transition is incomplete)"
+  },
+  "material": "Nd0.825Sr0.175NiO2 / LSAT (001), nominal thickness d = 5 nm, STO-capped",
+  "samples": {
+    "S1": {
+      "points": [
+        {"dose": 0.0,  "Tc": 16.5029, "rho0": 0.107461, "slope_dRdT": 9.9004, "delta_Tc_fwhm": 1.7983, "censored_Tc_upper": null},
+        {"dose": 1.0,  "Tc": 14.3224, "rho0": 0.118960, "slope_dRdT": 10.0998, "delta_Tc_fwhm": 1.9000, "censored_Tc_upper": null},
+        {"dose": 4.0,  "Tc": 8.3057,  "rho0": 0.142579, "slope_dRdT": 10.2007, "delta_Tc_fwhm": 1.7999, "censored_Tc_upper": null},
+        {"dose": 8.0,  "Tc": 0.0,     "rho0": 0.195148, "slope_dRdT": 10.2007, "delta_Tc_fwhm": null,   "censored_Tc_upper": 0.4}
+      ],
+      "paper_AG_C_K_per_mOhm_cm": 40.0
+    },
+    "S2": {
+      "points": [
+        {"dose": 0.0,  "Tc": 13.5470, "rho0": 0.076046, "slope_dRdT": 5.3996,  "delta_Tc_fwhm": 3.4000, "censored_Tc_upper": null},
+        {"dose": 2.56, "Tc": 10.1583, "rho0": 0.243796, "slope_dRdT": 15.1001, "delta_Tc_fwhm": 4.0894, "censored_Tc_upper": null},
+        {"dose": 4.56, "Tc": 5.3513,  "rho0": 0.696549, "slope_dRdT": 34.6002, "delta_Tc_fwhm": 5.0180, "censored_Tc_upper": null},
+        {"dose": 6.56, "Tc": 0.0,     "rho0": 0.919805, "slope_dRdT": 39.2004, "delta_Tc_fwhm": null,   "censored_Tc_upper": 0.4}
+      ],
+      "paper_AG_C_K_per_mOhm_cm": 3.0
+    },
+    "S3": {
+      "points": [
+        {"dose": 0.0,  "Tc": 14.4529, "rho0": 0.106362, "slope_dRdT": 8.6001,  "delta_Tc_fwhm": 2.2999, "censored_Tc_upper": null},
+        {"dose": 4.0,  "Tc": 6.0461,  "rho0": 0.195487, "slope_dRdT": 10.3001, "delta_Tc_fwhm": 1.5000, "censored_Tc_upper": null}
+      ],
+      "paper_AG_C_K_per_mOhm_cm": null
+    },
+    "S4": {
+      "points": [
+        {"dose": 0.0,  "Tc": 12.8430, "rho0": 0.326819, "slope_dRdT": 23.8003, "delta_Tc_fwhm": 3.7002, "censored_Tc_upper": null},
+        {"dose": 0.34, "Tc": 11.9889, "rho0": 0.466177, "slope_dRdT": 36.3002, "delta_Tc_fwhm": 3.6000, "censored_Tc_upper": null},
+        {"dose": 0.74, "Tc": 10.9459, "rho0": 0.694575, "slope_dRdT": null,    "delta_Tc_fwhm": 4.0837, "censored_Tc_upper": null},
+        {"dose": 1.74, "Tc": 6.1374,  "rho0": 0.875936, "slope_dRdT": 36.6002, "delta_Tc_fwhm": 6.4897, "censored_Tc_upper": null}
+      ],
+      "paper_AG_C_K_per_mOhm_cm": null,
+      "note": "Slope at dose=0.74 C/cm^2 is absent from both published Fig. S8(c) and Fig. 2(c)."
+    },
+    "S5": {
+      "points": [
+        {"dose": 0.0,  "Tc": 14.1458, "rho0": 0.151532, "slope_dRdT": 11.7998, "delta_Tc_fwhm": 3.4006, "censored_Tc_upper": null},
+        {"dose": 2.56, "Tc": 10.5491, "rho0": 0.187945, "slope_dRdT": 11.7001, "delta_Tc_fwhm": 3.5986, "censored_Tc_upper": null},
+        {"dose": 3.56, "Tc": 8.1394,  "rho0": 0.386626, "slope_dRdT": 19.1997, "delta_Tc_fwhm": 4.2942, "censored_Tc_upper": null}
+      ],
+      "paper_AG_C_K_per_mOhm_cm": null
+    },
+    "S6": {
+      "points": [
+        {"dose": 0.0,  "Tc": 14.1139, "rho0": 0.986787, "slope_dRdT": 65.2999, "delta_Tc_fwhm": 2.1000, "censored_Tc_upper": null},
+        {"dose": 5.0,  "Tc": 3.8382,  "rho0": 1.898482, "slope_dRdT": 79.2992, "delta_Tc_fwhm": 3.5264, "censored_Tc_upper": null}
+      ],
+      "paper_AG_C_K_per_mOhm_cm": null
+    }
+  },
+  "cross_check_max_abs_diff": {
+    "figS8_vs_fig2_dTc_K": 0.0004,
+    "figS8_vs_fig2_drho0_mOhm_cm": 0.0001,
+    "figS8_vs_fig2_norm_slope": 0.0007
+  }
+}

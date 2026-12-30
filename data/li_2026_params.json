@@ -1,0 +1,28 @@
+{
+  "source": "Li et al., National Science Review 13, nwag068 (2026), PMC13116388, arXiv:2601.12676, DOI 10.1093/nsr/nwag068",
+  "material": "Nd0.8Sr0.2NiO2 / SrTiO3 (001), uncapped",
+  "film1_thickness_nm": 15.0,
+  "film2_thickness_nm": 10.0,
+  "bulk_Tc_film1_K": 8.60,
+  "bulk_Tc_film2_K": 12.6,
+  "T_base_K": 5.00,
+  "scan_height_um": 0.8,
+  "patch_size_below_Tc_um": 13.0,
+  "patch_size_above_Tc_um": 1.0,
+  "local_Tc_max_R1_K": 9.63,
+  "fig4e_linear_regime": {
+    "condition": "Tc > 8 K",
+    "formula": "Tc = T0 + alpha * Lambda_inv",
+    "T0_K": 7.29,
+    "alpha_K_um": 1750.0
+  },
+  "fig4e_parabolic_regime": {
+    "condition": "Tc < 8 K",
+    "formula": "Tc = gamma * sqrt(Lambda_inv)",
+    "gamma_K_um_half": 405.0
+  },
+  "fig4e_inset_rescale_R5_R6": 2.9,
+  "fig4e_inset_rescale_STO_capped_R08Sr02NiO2": 0.15,
+  "fig3h_approx_Lambda0_inv_range_um_inv": [0.0012, 0.0019],
+  "fig3h_approx_Tc_range_K": [9.1, 9.6]
+}

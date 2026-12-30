@@ -1,0 +1,22 @@
+{
+  "source": "Wang et al., Evolution of the Superfluid Density in Infinite-Layer Nickelates, arXiv:2603.05606v2 (23 Mar 2026); published DOI 10.1103/25gn-bfgw (6 Nov 2026)",
+  "extraction_method": "Exact vector-coordinate extraction from Form XObjects obj 362 (Fig. 3b) and obj 360 (Fig. 2e) in arXiv:2603.05606v2; matched 1-to-1 by exact RGB color and Tc.",
+  "nominal_film_thickness_nm": 5.0,
+  "c_axis_nm": 0.334,
+  "reported_power_law": {"prefactor_K": 10.9, "prefactor_err": 0.2, "exponent": 0.43, "exponent_err": 0.03},
+  "reported_A_factor": 0.9,
+  "reported_T_theta_formula_text": "T_Theta = A * J_s(0) * pi / 2",
+  "points": [
+    {"idx": 1,  "sr_x_legend_order": 0.12,   "batch": 1, "lam0_inv2_um2": 0.6073, "lam0_inv2_err": 0.0896, "Tc_K": 8.948,  "Tc_err": 0.551, "fig2e_Ttheta_over_Tc": 1.649, "fig2e_err": 0.179},
+    {"idx": 2,  "sr_x_legend_order": 0.12,   "batch": 1, "lam0_inv2_um2": 0.6375, "lam0_inv2_err": 0.0906, "Tc_K": 8.599,  "Tc_err": 0.551, "fig2e_Ttheta_over_Tc": 1.804, "fig2e_err": 0.191},
+    {"idx": 3,  "sr_x_legend_order": 0.1375, "batch": 1, "lam0_inv2_um2": 0.8479, "lam0_inv2_err": 0.1010, "Tc_K": 10.547, "Tc_err": 0.627, "fig2e_Ttheta_over_Tc": 1.955, "fig2e_err": 0.154},
+    {"idx": 4,  "sr_x_legend_order": 0.15,   "batch": 1, "lam0_inv2_um2": 1.9865, "lam0_inv2_err": 0.2427, "Tc_K": 14.197, "Tc_err": 0.617, "fig2e_Ttheta_over_Tc": 3.399, "fig2e_err": 0.222},
+    {"idx": 5,  "sr_x_legend_order": 0.175,  "batch": 1, "lam0_inv2_um2": 1.7198, "lam0_inv2_err": 0.2135, "Tc_K": 13.897, "Tc_err": 0.682, "fig2e_Ttheta_over_Tc": 3.009, "fig2e_err": 0.219},
+    {"idx": 6,  "sr_x_legend_order": 0.1875, "batch": 2, "lam0_inv2_um2": 0.5490, "lam0_inv2_err": 0.0698, "Tc_K": 9.101,  "Tc_err": 0.540, "fig2e_Ttheta_over_Tc": 1.589, "fig2e_err": 0.137},
+    {"idx": 7,  "sr_x_legend_order": 0.1875, "batch": 2, "lam0_inv2_um2": 0.4260, "lam0_inv2_err": 0.0490, "Tc_K": 8.397,  "Tc_err": 0.720, "fig2e_Ttheta_over_Tc": 1.333, "fig2e_err": 0.134},
+    {"idx": 8,  "sr_x_legend_order": 0.2125, "batch": 2, "lam0_inv2_um2": 0.8885, "lam0_inv2_err": 0.0896, "Tc_K": 10.651, "Tc_err": 0.497, "fig2e_Ttheta_over_Tc": 2.191, "fig2e_err": 0.104},
+    {"idx": 9,  "sr_x_legend_order": 0.225,  "batch": 2, "lam0_inv2_um2": 0.2708, "lam0_inv2_err": 0.0427, "Tc_K": 6.225,  "Tc_err": 0.780, "fig2e_Ttheta_over_Tc": 1.151, "fig2e_err": 0.212},
+    {"idx": 10, "sr_x_legend_order": 0.25,   "batch": 2, "lam0_inv2_um2": 0.2708, "lam0_inv2_err": 0.0469, "Tc_K": 4.921,  "Tc_err": 0.748, "fig2e_Ttheta_over_Tc": 1.451, "fig2e_err": 0.326}
+  ],
+  "batch_note": "Exact 1-to-1 ratio check shows points 1-5 share a constant scaling factor 0.551 relative to 0.9*(pi/2)*J_s(d=5nm)/Tc, and points 6-10 share 0.597 (ratio 0.923 = 12/13), consistent with two discrete film thicknesses or dead-layer offsets and omission of the pi/2 factor in the plotted T_Theta."
+}

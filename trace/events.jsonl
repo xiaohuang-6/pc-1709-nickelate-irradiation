@@ -1,0 +1,9 @@
+{"schema":"pc-trace/1","step":1,"event":"prior_art_check","problem":"PC-1709","finding":"Zero prior solution submissions for PC-1709; reviewed #4974, #11914, #11805, #11806, #10123, #13562."}
+{"schema":"pc-trace/1","step":2,"event":"source_fetch","sources":["arXiv:2506.09543v1","arXiv:2603.05606v2","PMC13116388","arXiv:2601.12676","arXiv:2201.12971","arXiv:1704.04803","arXiv:1908.09476"],"blocked_respected":["edmond_403","arxiv_2203.16986_404"]}
+{"schema":"pc-trace/1","step":3,"event":"vector_extraction","datasets":["data/ranna_2025_vectors.json","data/wang_2026_vectors.json","data/li_2026_params.json"],"cross_check":"Fig S8 vs Fig 2 max diff 0.0004 K and 0.0001 mOhm*cm"}
+{"schema":"pc-trace/1","step":4,"event":"bug_catch","job":"64190720","detail":"Fixed dt_dg_0 draft sign typo and added sp.limit on near-critical expansion in prove_theorem_1.py."}
+{"schema":"pc-trace/1","step":5,"event":"bug_catch","job":"64191505","detail":"Fixed reversed bisection branch in ag_t_mp, ag_t_arb, and cpp ag_t; updated stale 0.5794 estimate to exact 0.628263858821."}
+{"schema":"pc-trace/1","step":6,"event":"bug_catch","job":"64191777","detail":"Discovered honest S4 reversal on dTheta_K Tobit NLL (+23.52 AG vs +12.61 HYP); AG wins on dose (-6.44 vs +11.66) and excl-S4 dTheta_K (+4.63 vs +12.48)."}
+{"schema":"pc-trace/1","step":7,"event":"bug_catch","job":"64192198","detail":"Fixed swapped atan/atanh branches in dirty_swave_rhos_exact (verified 6.68e-51) and 2-term ln(2g)/g asymptotic check (2.27e-9)."}
+{"schema":"pc-trace/1","step":8,"event":"bug_catch","job":"64192644","detail":"Fixed mpc float conversion via mp.re(mp.quad(...)) in prove_theorem_3.py."}
+{"schema":"pc-trace/1","step":9,"event":"bug_catch","job":"64193058","detail":"T1-T5, audit (12/6/13), and 3 PNGs passed; upgraded C++17 SCTMA quadrature GL64->GL128, updated TM-31, polished fig1-3."}

@@ -1,0 +1,1196 @@
+{
+  "all_rows": [
+    {
+      "A_mOhm_cm_K": 0.00099004,
+      "A_ratio": 1.0,
+      "Rsq_5nm_Ohm": 214.922,
+      "Tc": 16.5029,
+      "Tc0": 16.5029,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 1.0,
+      "Theta_K": 108.54207910791483,
+      "Theta_ratio": 1.0,
+      "censored": false,
+      "dTheta_K": 0.0,
+      "dTheta_over_Tc0": 0.0,
+      "delta_Tc_fwhm": 1.7983,
+      "dose": 0.0,
+      "drho0": 0.0,
+      "drho0_over_A": 0.0,
+      "rho0": 0.107461,
+      "rho_ratio": 1.0,
+      "sample": "S1"
+    },
+    {
+      "A_mOhm_cm_K": 0.0010099800000000002,
+      "A_ratio": 1.0201406003797828,
+      "Rsq_5nm_Ohm": 237.92,
+      "Tc": 14.3224,
+      "Tc0": 16.5029,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.8678717073968818,
+      "Theta_K": 117.78451058436798,
+      "Theta_ratio": 1.085150676607771,
+      "censored": false,
+      "dTheta_K": 9.242431476453149,
+      "dTheta_over_Tc0": 0.5600489293671506,
+      "delta_Tc_fwhm": 1.9,
+      "dose": 1.0,
+      "drho0": 0.011498999999999995,
+      "drho0_over_A": 11.385373967801335,
+      "rho0": 0.11896,
+      "rho_ratio": 1.107006262737179,
+      "sample": "S1"
+    },
+    {
+      "A_mOhm_cm_K": 0.00102007,
+      "A_ratio": 1.0303321077936247,
+      "Rsq_5nm_Ohm": 285.158,
+      "Tc": 8.3057,
+      "Tc0": 16.5029,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.5032873010198208,
+      "Theta_K": 139.7737410177733,
+      "Theta_ratio": 1.287737826348501,
+      "censored": false,
+      "dTheta_K": 31.23166190985846,
+      "dTheta_over_Tc0": 1.8924953741377855,
+      "delta_Tc_fwhm": 1.7999,
+      "dose": 4.0,
+      "drho0": 0.03511800000000001,
+      "drho0_over_A": 34.42704912407973,
+      "rho0": 0.142579,
+      "rho_ratio": 1.3267976289072316,
+      "sample": "S1"
+    },
+    {
+      "A_mOhm_cm_K": 0.00102007,
+      "A_ratio": 1.0303321077936247,
+      "Rsq_5nm_Ohm": 390.296,
+      "Tc": 0.0,
+      "Tc0": 16.5029,
+      "Tc_cen_ratio": 0.024238164201443382,
+      "Tc_ratio": 0.0,
+      "Theta_K": 191.30843961688902,
+      "Theta_ratio": 1.7625278711188692,
+      "censored": true,
+      "dTheta_K": 82.76636050897419,
+      "dTheta_over_Tc0": 5.015261590930939,
+      "delta_Tc_fwhm": null,
+      "dose": 8.0,
+      "drho0": 0.08768699999999999,
+      "drho0_over_A": 85.96174772319544,
+      "rho0": 0.195148,
+      "rho_ratio": 1.8159890564949144,
+      "sample": "S1"
+    },
+    {
+      "A_mOhm_cm_K": 0.00053996,
+      "A_ratio": 1.0,
+      "Rsq_5nm_Ohm": 152.092,
+      "Tc": 13.547,
+      "Tc0": 13.547,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 1.0,
+      "Theta_K": 140.83635824875915,
+      "Theta_ratio": 1.0,
+      "censored": false,
+      "dTheta_K": 0.0,
+      "dTheta_over_Tc0": 0.0,
+      "delta_Tc_fwhm": 3.4,
+      "dose": 0.0,
+      "drho0": 0.0,
+      "drho0_over_A": 0.0,
+      "rho0": 0.076046,
+      "rho_ratio": 1.0,
+      "sample": "S2"
+    },
+    {
+      "A_mOhm_cm_K": 0.00151001,
+      "A_ratio": 2.7965219645899695,
+      "Rsq_5nm_Ohm": 487.59200000000004,
+      "Tc": 10.1583,
+      "Tc0": 13.547,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.7498560566915184,
+      "Theta_K": 161.45323540903703,
+      "Theta_ratio": 1.1463888829322206,
+      "censored": false,
+      "dTheta_K": 20.61687716027788,
+      "dTheta_over_Tc0": 1.5218776969275765,
+      "delta_Tc_fwhm": 4.0894,
+      "dose": 2.56,
+      "drho0": 0.16775,
+      "drho0_over_A": 111.09197952331442,
+      "rho0": 0.243796,
+      "rho_ratio": 3.205901691081714,
+      "sample": "S2"
+    },
+    {
+      "A_mOhm_cm_K": 0.0034600200000000003,
+      "A_ratio": 6.407919105118898,
+      "Rsq_5nm_Ohm": 1393.098,
+      "Tc": 5.3513,
+      "Tc0": 13.547,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.3950173470140991,
+      "Theta_K": 201.31357622210274,
+      "Theta_ratio": 1.4294148096794914,
+      "censored": false,
+      "dTheta_K": 60.477217973343585,
+      "dTheta_over_Tc0": 4.464251714279441,
+      "delta_Tc_fwhm": 5.018,
+      "dose": 4.56,
+      "drho0": 0.620503,
+      "drho0_over_A": 179.33509054860954,
+      "rho0": 0.696549,
+      "rho_ratio": 9.159574468085106,
+      "sample": "S2"
+    },
+    {
+      "A_mOhm_cm_K": 0.0039200400000000005,
+      "A_ratio": 7.259871101563079,
+      "Rsq_5nm_Ohm": 1839.61,
+      "Tc": 0.0,
+      "Tc0": 13.547,
+      "Tc_cen_ratio": 0.029526832509042592,
+      "Tc_ratio": 0.0,
+      "Theta_K": 234.64173834960863,
+      "Theta_ratio": 1.666059398775145,
+      "censored": true,
+      "dTheta_K": 93.80538010084948,
+      "dTheta_over_Tc0": 6.924439366712148,
+      "delta_Tc_fwhm": null,
+      "dose": 6.56,
+      "drho0": 0.8437589999999999,
+      "drho0_over_A": 215.24244650564785,
+      "rho0": 0.919805,
+      "rho_ratio": 12.095376482655235,
+      "sample": "S2"
+    },
+    {
+      "A_mOhm_cm_K": 0.00086001,
+      "A_ratio": 1.0,
+      "Rsq_5nm_Ohm": 212.724,
+      "Tc": 14.4529,
+      "Tc0": 14.4529,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 1.0,
+      "Theta_K": 123.67530610109185,
+      "Theta_ratio": 1.0,
+      "censored": false,
+      "dTheta_K": 0.0,
+      "dTheta_over_Tc0": 0.0,
+      "delta_Tc_fwhm": 2.2999,
+      "dose": 0.0,
+      "drho0": 0.0,
+      "drho0_over_A": 0.0,
+      "rho0": 0.106362,
+      "rho_ratio": 1.0,
+      "sample": "S3"
+    },
+    {
+      "A_mOhm_cm_K": 0.00103001,
+      "A_ratio": 1.197672120091627,
+      "Rsq_5nm_Ohm": 390.974,
+      "Tc": 6.0461,
+      "Tc0": 14.4529,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.418331269157055,
+      "Theta_K": 189.7913612489199,
+      "Theta_ratio": 1.5345938266268369,
+      "censored": false,
+      "dTheta_K": 66.11605514782806,
+      "dTheta_over_Tc0": 4.57458746326537,
+      "delta_Tc_fwhm": 1.5,
+      "dose": 4.0,
+      "drho0": 0.089125,
+      "drho0_over_A": 86.52828613314433,
+      "rho0": 0.195487,
+      "rho_ratio": 1.837940241815686,
+      "sample": "S3"
+    },
+    {
+      "A_mOhm_cm_K": 0.00238003,
+      "A_ratio": 1.0,
+      "Rsq_5nm_Ohm": 653.638,
+      "Tc": 12.843,
+      "Tc0": 12.843,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 1.0,
+      "Theta_K": 137.31717667424363,
+      "Theta_ratio": 1.0,
+      "censored": false,
+      "dTheta_K": 0.0,
+      "dTheta_over_Tc0": 0.0,
+      "delta_Tc_fwhm": 3.7002,
+      "dose": 0.0,
+      "drho0": 0.0,
+      "drho0_over_A": 0.0,
+      "rho0": 0.326819,
+      "rho_ratio": 1.0,
+      "sample": "S4"
+    },
+    {
+      "A_mOhm_cm_K": 0.00363002,
+      "A_ratio": 1.525199262194174,
+      "Rsq_5nm_Ohm": 932.354,
+      "Tc": 11.9889,
+      "Tc0": 12.843,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.9334968465311843,
+      "Theta_K": 128.42270841482969,
+      "Theta_ratio": 0.9352268341453436,
+      "censored": false,
+      "dTheta_K": -8.89446825941394,
+      "dTheta_over_Tc0": -0.6925537848955805,
+      "delta_Tc_fwhm": 3.6,
+      "dose": 0.34,
+      "drho0": 0.13935799999999998,
+      "drho0_over_A": 38.39042209133834,
+      "rho0": 0.466177,
+      "rho_ratio": 1.4264072774226713,
+      "sample": "S4"
+    },
+    {
+      "A_mOhm_cm_K": null,
+      "A_ratio": null,
+      "Rsq_5nm_Ohm": 1389.15,
+      "Tc": 10.9459,
+      "Tc0": 12.843,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.8522852915985362,
+      "Theta_K": null,
+      "Theta_ratio": null,
+      "censored": false,
+      "dTheta_K": null,
+      "dTheta_over_Tc0": null,
+      "delta_Tc_fwhm": 4.0837,
+      "dose": 0.74,
+      "drho0": 0.367756,
+      "drho0_over_A": null,
+      "rho0": 0.694575,
+      "rho_ratio": 2.1252589353740143,
+      "sample": "S4"
+    },
+    {
+      "A_mOhm_cm_K": 0.0036600200000000004,
+      "A_ratio": 1.5378041453258995,
+      "Rsq_5nm_Ohm": 1751.872,
+      "Tc": 6.1374,
+      "Tc0": 12.843,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.4778790002335903,
+      "Theta_K": 239.3254681668406,
+      "Theta_ratio": 1.7428662164718867,
+      "censored": false,
+      "dTheta_K": 102.00829149259698,
+      "dTheta_over_Tc0": 7.942715213937318,
+      "delta_Tc_fwhm": 6.4897,
+      "dose": 1.74,
+      "drho0": 0.5491170000000001,
+      "drho0_over_A": 150.0311473707794,
+      "rho0": 0.875936,
+      "rho_ratio": 2.680186892438934,
+      "sample": "S4"
+    },
+    {
+      "A_mOhm_cm_K": 0.00117998,
+      "A_ratio": 1.0,
+      "Rsq_5nm_Ohm": 303.064,
+      "Tc": 14.1458,
+      "Tc0": 14.1458,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 1.0,
+      "Theta_K": 128.41912574789404,
+      "Theta_ratio": 1.0,
+      "censored": false,
+      "dTheta_K": 0.0,
+      "dTheta_over_Tc0": 0.0,
+      "delta_Tc_fwhm": 3.4006,
+      "dose": 0.0,
+      "drho0": 0.0,
+      "drho0_over_A": 0.0,
+      "rho0": 0.151532,
+      "rho_ratio": 1.0,
+      "sample": "S5"
+    },
+    {
+      "A_mOhm_cm_K": 0.0011700100000000002,
+      "A_ratio": 0.9915507042492248,
+      "Rsq_5nm_Ohm": 375.89,
+      "Tc": 10.5491,
+      "Tc0": 14.1458,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.7457407852507458,
+      "Theta_K": 160.63537918479327,
+      "Theta_ratio": 1.2508680326958816,
+      "censored": false,
+      "dTheta_K": 32.21625343689922,
+      "dTheta_over_Tc0": 2.2774430174963043,
+      "delta_Tc_fwhm": 3.5986,
+      "dose": 2.56,
+      "drho0": 0.036413,
+      "drho0_over_A": 31.121956222596385,
+      "rho0": 0.187945,
+      "rho_ratio": 1.240299078742444,
+      "sample": "S5"
+    },
+    {
+      "A_mOhm_cm_K": 0.00191997,
+      "A_ratio": 1.6271207986576044,
+      "Rsq_5nm_Ohm": 773.2520000000001,
+      "Tc": 8.1394,
+      "Tc0": 14.1458,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.5753934029888731,
+      "Theta_K": 201.37085475293887,
+      "Theta_ratio": 1.568075265893493,
+      "censored": false,
+      "dTheta_K": 72.95172900504483,
+      "dTheta_over_Tc0": 5.157129961193063,
+      "delta_Tc_fwhm": 4.2942,
+      "dose": 3.56,
+      "drho0": 0.23509400000000003,
+      "drho0_over_A": 122.44670489643069,
+      "rho0": 0.386626,
+      "rho_ratio": 2.5514478789958557,
+      "sample": "S5"
+    },
+    {
+      "A_mOhm_cm_K": 0.006529989999999999,
+      "A_ratio": 1.0,
+      "Rsq_5nm_Ohm": 1973.5739999999998,
+      "Tc": 14.1139,
+      "Tc0": 14.1139,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 1.0,
+      "Theta_K": 151.116157911421,
+      "Theta_ratio": 1.0,
+      "censored": false,
+      "dTheta_K": 0.0,
+      "dTheta_over_Tc0": 0.0,
+      "delta_Tc_fwhm": 2.1,
+      "dose": 0.0,
+      "drho0": 0.0,
+      "drho0_over_A": 0.0,
+      "rho0": 0.986787,
+      "rho_ratio": 1.0,
+      "sample": "S6"
+    },
+    {
+      "A_mOhm_cm_K": 0.00792992,
+      "A_ratio": 1.2143847080929682,
+      "Rsq_5nm_Ohm": 3796.964,
+      "Tc": 3.8382,
+      "Tc0": 14.1139,
+      "Tc_cen_ratio": null,
+      "Tc_ratio": 0.27194467865012506,
+      "Theta_K": 239.40745934385214,
+      "Theta_ratio": 1.5842611581230408,
+      "censored": false,
+      "dTheta_K": 88.29130143243114,
+      "dTheta_over_Tc0": 6.2556275326048185,
+      "delta_Tc_fwhm": 3.5264,
+      "dose": 5.0,
+      "drho0": 0.911695,
+      "drho0_over_A": 114.96900347040071,
+      "rho0": 1.898482,
+      "rho_ratio": 1.9239025240502763,
+      "sample": "S6"
+    }
+  ],
+  "finkelstein_2d_test": {
+    "R_Q_pair_Ohm": 6453.201864826128,
+    "R_Q_single_Ohm": 25812.807459304513,
+    "S1_8C_Rsq_5nm_Ohm": 390.296,
+    "S1_8C_predicted_Tc_ratio_gamma5": 0.8726118836271424,
+    "S1_8C_predicted_Tc_ratio_phys_gamma": 0.9864302472111357,
+    "S6_pristine_Rsq_5nm_Ohm": 1973.5739999999998,
+    "S6_pristine_predicted_Tc_ratio_gamma5": 0.42541503375307443,
+    "S6_to_S1_8C_Rsq_ratio": 5.056608317789575,
+    "gamma_S1_8C_cervasio": 2.1498591518232737,
+    "gamma_S1_pristine_cervasio": 1.5532288978215174
+  },
+  "fits_all_6_samples": {
+    "dTheta_K": {
+      "AG": {
+        "tobit_AIC": 49.03509131758083,
+        "tobit_nll": 23.517545658790414,
+        "tobit_pred_at_censored": [
+          0.36765046041010974,
+          0.2463647402440317
+        ],
+        "tobit_xc": 105.0077589722939,
+        "uncensored_R2": 0.4177885437044434,
+        "uncensored_RMSE": 0.15892467813811523,
+        "uncensored_pred_at_censored": [
+          0.42440681036962274,
+          0.32348684637777414
+        ],
+        "uncensored_xc": 113.12798401681235
+      },
+      "Hyperbolic_DirtyS_EK": {
+        "tobit_AIC": 27.22270921478834,
+        "tobit_nll": 12.61135460739417,
+        "tobit_pred_at_censored": [
+          0.33404912923178726,
+          0.30679875736695383
+        ],
+        "tobit_xc": 41.51662212831618,
+        "uncensored_R2": 0.7832604792319813,
+        "uncensored_RMSE": 0.09696612075437155,
+        "uncensored_pred_at_censored": [
+          0.4049855818334687,
+          0.3752088386278532
+        ],
+        "uncensored_xc": 56.33339570199164
+      },
+      "Linear": {
+        "tobit_AIC": 33.02517950659443,
+        "tobit_nll": 15.512589753297211,
+        "tobit_pred_at_censored": [
+          0.2864371613079101,
+          0.19126523266545115
+        ],
+        "tobit_xc": 115.9902898820783,
+        "uncensored_R2": 0.5199719508262755,
+        "uncensored_RMSE": 0.14430596208359253,
+        "uncensored_pred_at_censored": [
+          0.3867799105600065,
+          0.30499126430528056
+        ],
+        "uncensored_xc": 134.97007344387282
+      },
+      "Sqrt": {
+        "tobit_AIC": 52.723571259789225,
+        "tobit_nll": 25.361785629894612,
+        "tobit_pred_at_censored": [
+          0.27723892777899384,
+          0.0
+        ],
+        "tobit_xc": 89.65756883951812,
+        "uncensored_R2": 0.1814803336013715,
+        "uncensored_RMSE": 0.18843671577050652,
+        "uncensored_pred_at_censored": [
+          0.4862085855930822,
+          0.36681460999156684
+        ],
+        "uncensored_xc": 108.38950918968229
+      }
+    },
+    "dTheta_over_Tc0": {
+      "AG": {
+        "tobit_AIC": 58.021791936483865,
+        "tobit_nll": 28.010895968241933,
+        "tobit_pred_at_censored": [
+          0.38344382270296684,
+          0.0
+        ],
+        "tobit_xc": 6.489181075654279,
+        "uncensored_R2": 0.24197295137765196,
+        "uncensored_RMSE": 0.18133987770514448,
+        "uncensored_pred_at_censored": [
+          0.5610279816491502,
+          0.3534537216059304
+        ],
+        "uncensored_xc": 8.637406223615187
+      },
+      "Hyperbolic_DirtyS_EK": {
+        "tobit_AIC": 32.241005859070825,
+        "tobit_nll": 15.120502929535412,
+        "tobit_pred_at_censored": [
+          0.36316992750250726,
+          0.2923074637054883
+        ],
+        "tobit_xc": 2.8600913603866744,
+        "uncensored_R2": 0.7472313660563177,
+        "uncensored_RMSE": 0.1047158826592607,
+        "uncensored_pred_at_censored": [
+          0.4422170649731322,
+          0.36476527035451894
+        ],
+        "uncensored_xc": 3.976160118106035
+      },
+      "Linear": {
+        "tobit_AIC": 55.19434934822363,
+        "tobit_nll": 26.597174674111816,
+        "tobit_pred_at_censored": [
+          0.4074866911648888,
+          0.18193250608944866
+        ],
+        "tobit_xc": 8.464386396300544,
+        "uncensored_R2": 0.3949154427381326,
+        "uncensored_RMSE": 0.16201640886405622,
+        "uncensored_pred_at_censored": [
+          0.49776409146786404,
+          0.306576131002804
+        ],
+        "uncensored_xc": 9.985868206016642
+      },
+      "Sqrt": {
+        "tobit_AIC": 68.8442502306021,
+        "tobit_nll": 33.42212511530105,
+        "tobit_pred_at_censored": [
+          0.3035420424152632,
+          0.0
+        ],
+        "tobit_xc": 5.5242540482079665,
+        "uncensored_R2": -0.05520291800170041,
+        "uncensored_RMSE": 0.21395328495664612,
+        "uncensored_pred_at_censored": [
+          0.6348173684280858,
+          0.41919960788082505
+        ],
+        "uncensored_xc": 8.40067596788562
+      }
+    },
+    "dose": {
+      "AG": {
+        "tobit_AIC": -10.882598735651177,
+        "tobit_nll": -6.4412993678255885,
+        "tobit_pred_at_censored": [
+          0.0,
+          0.0
+        ],
+        "tobit_xc": 5.808687185182174,
+        "uncensored_R2": 0.7430949724010012,
+        "uncensored_RMSE": 0.10556920931631493,
+        "uncensored_pred_at_censored": [
+          0.0,
+          0.0
+        ],
+        "uncensored_xc": 5.808690231325044
+      },
+      "Hyperbolic_DirtyS_EK": {
+        "tobit_AIC": 25.31425731014039,
+        "tobit_nll": 11.657128655070196,
+        "tobit_pred_at_censored": [
+          0.2709564567895315,
+          0.3118843680447684
+        ],
+        "tobit_xc": 2.9732814651517603,
+        "uncensored_R2": 0.6959911762904629,
+        "uncensored_RMSE": 0.1148402321079618,
+        "uncensored_pred_at_censored": [
+          0.3173464596205242,
+          0.3618040915433806
+        ],
+        "uncensored_xc": 3.7189753319860213
+      },
+      "Linear": {
+        "tobit_AIC": -8.93100072145835,
+        "tobit_nll": -5.465500360729175,
+        "tobit_pred_at_censored": [
+          0.0,
+          0.07429110907713421
+        ],
+        "tobit_xc": 7.086461050903537,
+        "uncensored_R2": 0.7463326614999415,
+        "uncensored_RMSE": 0.10490187318010699,
+        "uncensored_pred_at_censored": [
+          0.0,
+          0.11216200164261447
+        ],
+        "uncensored_xc": 7.388735346016777
+      },
+      "Sqrt": {
+        "tobit_AIC": -8.26052281002417,
+        "tobit_nll": -5.130261405012085,
+        "tobit_pred_at_censored": [
+          0.0,
+          0.0
+        ],
+        "tobit_xc": 5.291276675945565,
+        "uncensored_R2": 0.7044116913702021,
+        "uncensored_RMSE": 0.11323862657274358,
+        "uncensored_pred_at_censored": [
+          0.0,
+          0.0
+        ],
+        "uncensored_xc": 5.291276168034859
+      }
+    },
+    "drho0": {
+      "AG": {
+        "tobit_AIC": 204.68939955058815,
+        "tobit_nll": 101.34469977529407,
+        "tobit_pred_at_censored": [
+          0.9136437770593894,
+          0.0
+        ],
+        "tobit_xc": 0.7132122139918209,
+        "uncensored_R2": -0.5394269927324182,
+        "uncensored_RMSE": 0.2584226143681118,
+        "uncensored_pred_at_censored": [
+          0.9356389072183352,
+          0.25719570913335227
+        ],
+        "uncensored_xc": 0.9534497962311533
+      },
+      "Hyperbolic_DirtyS_EK": {
+        "tobit_AIC": 125.16094836192602,
+        "tobit_nll": 61.58047418096301,
+        "tobit_pred_at_censored": [
+          0.6752693139354321,
+          0.17770448866626423
+        ],
+        "tobit_xc": 0.18234291636757344,
+        "uncensored_R2": 0.07034109664759647,
+        "uncensored_RMSE": 0.20082269159039418,
+        "uncensored_pred_at_censored": [
+          0.7827675789485402,
+          0.27245046263540834
+        ],
+        "uncensored_xc": 0.31596821672857467
+      },
+      "Linear": {
+        "tobit_AIC": 195.0359337357057,
+        "tobit_nll": 96.51796686785285,
+        "tobit_pred_at_censored": [
+          0.8936725425277517,
+          0.0
+        ],
+        "tobit_xc": 0.824688204576758,
+        "uncensored_R2": -0.3761812623541789,
+        "uncensored_RMSE": 0.24433674683837,
+        "uncensored_pred_at_censored": [
+          0.9163030803004205,
+          0.1946351309909392
+        ],
+        "uncensored_xc": 1.0476729647248957
+      },
+      "Sqrt": {
+        "tobit_AIC": 217.1808149116451,
+        "tobit_nll": 107.59040745582254,
+        "tobit_pred_at_censored": [
+          0.9334345427170628,
+          0.0
+        ],
+        "tobit_xc": 0.6813289124005871,
+        "uncensored_R2": -0.6286469148841716,
+        "uncensored_RMSE": 0.2658057904336792,
+        "uncensored_pred_at_censored": [
+          0.9346289095093505,
+          0.0
+        ],
+        "uncensored_xc": 0.6933488651231403
+      }
+    },
+    "drho0_over_A": {
+      "AG": {
+        "tobit_AIC": 104.50225913048324,
+        "tobit_nll": 51.25112956524162,
+        "tobit_pred_at_censored": [
+          0.6699447738210664,
+          0.0
+        ],
+        "tobit_xc": 191.78405779974395,
+        "uncensored_R2": 0.10373188234101138,
+        "uncensored_RMSE": 0.1971832139436115,
+        "uncensored_pred_at_censored": [
+          0.6891379612392671,
+          0.0
+        ],
+        "uncensored_xc": 202.7623093692116
+      },
+      "Hyperbolic_DirtyS_EK": {
+        "tobit_AIC": 67.23758212933744,
+        "tobit_nll": 32.61879106466872,
+        "tobit_pred_at_censored": [
+          0.4701666544514649,
+          0.2616639654259333
+        ],
+        "tobit_xc": 76.28124518280873,
+        "uncensored_R2": 0.4221131682067881,
+        "uncensored_RMSE": 0.15833333748678766,
+        "uncensored_pred_at_censored": [
+          0.5598370263897914,
+          0.3368503346540817
+        ],
+        "uncensored_xc": 109.33352443052249
+      },
+      "Linear": {
+        "tobit_AIC": 89.13439125503605,
+        "tobit_nll": 43.567195627518025,
+        "tobit_pred_at_censored": [
+          0.6033923040812588,
+          0.006920949915923957
+        ],
+        "tobit_xc": 216.74251056592624,
+        "uncensored_R2": 0.19608288783523564,
+        "uncensored_RMSE": 0.1867482770484027,
+        "uncensored_pred_at_censored": [
+          0.6530478568331286,
+          0.13125512110238002
+        ],
+        "uncensored_xc": 247.76255001212363
+      },
+      "Sqrt": {
+        "tobit_AIC": 133.38384840697378,
+        "tobit_nll": 65.69192420348689,
+        "tobit_pred_at_censored": [
+          0.6814523455918293,
+          0.0
+        ],
+        "tobit_xc": 160.48936613940376,
+        "uncensored_R2": -0.07786999366997982,
+        "uncensored_RMSE": 0.2162390666168021,
+        "uncensored_pred_at_censored": [
+          0.741734688550325,
+          0.0
+        ],
+        "uncensored_xc": 191.09844666530543
+      }
+    },
+    "rho0": {
+      "AG": {
+        "tobit_AIC": 183.55527287324557,
+        "tobit_nll": 90.77763643662279,
+        "tobit_pred_at_censored": [
+          0.849298058458667,
+          0.0
+        ],
+        "tobit_xc": 0.9198036259970828,
+        "uncensored_R2": -0.3605009951721856,
+        "uncensored_RMSE": 0.24294076739943954,
+        "uncensored_pred_at_censored": [
+          0.8689510444928304,
+          0.2726351900400798
+        ],
+        "uncensored_xc": 1.0540378798767795
+      },
+      "Hyperbolic_DirtyS_EK": {
+        "tobit_AIC": 121.55317067432473,
+        "tobit_nll": 59.776585337162366,
+        "tobit_pred_at_censored": [
+          0.6605237143697065,
+          0.2921893604834357
+        ],
+        "tobit_xc": 0.3797021685108155,
+        "uncensored_R2": 0.1759424495221994,
+        "uncensored_RMSE": 0.18907309727598484,
+        "uncensored_pred_at_censored": [
+          0.7494838292644573,
+          0.3882813672288493
+        ],
+        "uncensored_xc": 0.5838356457543808
+      },
+      "Linear": {
+        "tobit_AIC": 173.8088360520354,
+        "tobit_nll": 85.9044180260177,
+        "tobit_pred_at_censored": [
+          0.8172320167966018,
+          0.1385466169758255
+        ],
+        "tobit_xc": 1.0677362444976177,
+        "uncensored_R2": -0.2830807259020831,
+        "uncensored_RMSE": 0.23592716968305102,
+        "uncensored_pred_at_censored": [
+          0.8489527453367659,
+          0.2880581913444359
+        ],
+        "uncensored_xc": 1.291966546727978
+      },
+      "Sqrt": {
+        "tobit_AIC": 198.37146991926315,
+        "tobit_nll": 98.18573495963157,
+        "tobit_pred_at_censored": [
+          0.8876017842349341,
+          0.0
+        ],
+        "tobit_xc": 0.919801912686289,
+        "uncensored_R2": -0.4952163767486908,
+        "uncensored_RMSE": 0.25468477849182425,
+        "uncensored_pred_at_censored": [
+          0.8951738212917878,
+          0.25223716816402314
+        ],
+        "uncensored_xc": 0.982302618047632
+      }
+    }
+  },
+  "fits_excl_S4_sensitivity": {
+    "dTheta_K": {
+      "AG": {
+        "tobit_AIC": 11.25259624642983,
+        "tobit_nll": 4.626298123214915,
+        "tobit_pred_at_censored": [
+          0.23340473014362,
+          0.0
+        ],
+        "tobit_xc": 91.6545109022325,
+        "uncensored_R2": 0.5470862248753158,
+        "uncensored_RMSE": 0.13005562143654492,
+        "uncensored_pred_at_censored": [
+          0.29515250677110255,
+          0.12778585045829813
+        ],
+        "uncensored_xc": 96.9228640565658
+      },
+      "Hyperbolic_DirtyS_EK": {
+        "tobit_AIC": 26.969369654303694,
+        "tobit_nll": 12.484684827151847,
+        "tobit_pred_at_censored": [
+          0.3183741607076799,
+          0.29184211956785533
+        ],
+        "tobit_xc": 38.658555827683706,
+        "uncensored_R2": 0.7564582291783881,
+        "uncensored_RMSE": 0.09536918987709694,
+        "uncensored_pred_at_censored": [
+          0.38853069645309346,
+          0.3592333707644992
+        ],
+        "uncensored_xc": 52.59016520519861
+      },
+      "Linear": {
+        "tobit_AIC": 10.379240681595926,
+        "tobit_nll": 4.189620340797963,
+        "tobit_pred_at_censored": [
+          0.20289233914835303,
+          0.09657756306222653
+        ],
+        "tobit_xc": 103.83335222314238,
+        "uncensored_R2": 0.6328908099021697,
+        "uncensored_RMSE": 0.11708978055116319,
+        "uncensored_pred_at_censored": [
+          0.2993162715308908,
+          0.2058621029687726
+        ],
+        "uncensored_xc": 118.12228134625947
+      },
+      "Sqrt": {
+        "tobit_AIC": 16.52872480923149,
+        "tobit_nll": 7.264362404615746,
+        "tobit_pred_at_censored": [
+          0.0,
+          0.0
+        ],
+        "tobit_xc": 82.76635936177217,
+        "uncensored_R2": 0.35939673853113174,
+        "uncensored_RMSE": 0.1546735083549324,
+        "uncensored_pred_at_censored": [
+          0.31582565783337174,
+          0.0
+        ],
+        "uncensored_xc": 91.93666050263634
+      }
+    },
+    "dTheta_over_Tc0": {
+      "AG": {
+        "tobit_AIC": 28.075357336286334,
+        "tobit_nll": 13.037678668143167,
+        "tobit_pred_at_censored": [
+          0.3834438929784533,
+          0.0
+        ],
+        "tobit_xc": 6.489181654502663,
+        "uncensored_R2": 0.4947928863023755,
+        "uncensored_RMSE": 0.13735867482472447,
+        "uncensored_pred_at_censored": [
+          0.42629428365512884,
+          0.0
+        ],
+        "uncensored_xc": 6.873356802065572
+      },
+      "Hyperbolic_DirtyS_EK": {
+        "tobit_AIC": 30.374350895237598,
+        "tobit_nll": 14.187175447618799,
+        "tobit_pred_at_censored": [
+          0.34526676727169586,
+          0.27638152705459507
+        ],
+        "tobit_xc": 2.6447460888871572,
+        "uncensored_R2": 0.7261679950784912,
+        "uncensored_RMSE": 0.10112614846814565,
+        "uncensored_pred_at_censored": [
+          0.42235198097857657,
+          0.3462198433871419
+        ],
+        "uncensored_xc": 3.6669487270878887
+      },
+      "Linear": {
+        "tobit_AIC": 21.14031841584434,
+        "tobit_nll": 9.57015920792217,
+        "tobit_pred_at_censored": [
+          0.31277649348487535,
+          0.05116863478301881
+        ],
+        "tobit_xc": 7.297860948271508,
+        "uncensored_R2": 0.5786390985805401,
+        "uncensored_RMSE": 0.12544359190731755,
+        "uncensored_pred_at_censored": [
+          0.401498654634426,
+          0.17366498202732894
+        ],
+        "uncensored_xc": 8.379699778064055
+      },
+      "Sqrt": {
+        "tobit_AIC": 38.897815630406285,
+        "tobit_nll": 18.448907815203142,
+        "tobit_pred_at_censored": [
+          0.3035419490659189,
+          0.0
+        ],
+        "tobit_xc": 5.524253703371076,
+        "uncensored_R2": 0.3126419364887705,
+        "uncensored_RMSE": 0.16021858048994916,
+        "uncensored_pred_at_censored": [
+          0.47992380357866044,
+          0.0
+        ],
+        "uncensored_xc": 6.516092757187423
+      }
+    },
+    "dose": {
+      "AG": {
+        "tobit_AIC": -19.515897307191967,
+        "tobit_nll": -10.757948653595983,
+        "tobit_pred_at_censored": [
+          0.0,
+          0.0
+        ],
+        "tobit_xc": 5.9488670624638775,
+        "uncensored_R2": 0.9495873413218189,
+        "uncensored_RMSE": 0.04339015132293936,
+        "uncensored_pred_at_censored": [
+          0.0,
+          0.0
+        ],
+        "uncensored_xc": 5.948866946457952
+      },
+      "Hyperbolic_DirtyS_EK": {
+        "tobit_AIC": 27.612465352348842,
+        "tobit_nll": 12.806232676174421,
+        "tobit_pred_at_censored": [
+          0.2816186317729276,
+          0.3234425500724266
+        ],
+        "tobit_xc": 3.136146278046689,
+        "uncensored_R2": 0.7108182838046941,
+        "uncensored_RMSE": 0.1039218284046082,
+        "uncensored_pred_at_censored": [
+          0.3370405832777645,
+          0.38271045304854656
+        ],
+        "uncensored_xc": 4.067103654026251
+      },
+      "Linear": {
+        "tobit_AIC": -14.7811775271398,
+        "tobit_nll": -8.3905887635699,
+        "tobit_pred_at_censored": [
+          0.0,
+          0.09757142701592081
+        ],
+        "tobit_xc": 7.269273376737077,
+        "uncensored_R2": 0.9162437294459607,
+        "uncensored_RMSE": 0.05592809531823906,
+        "uncensored_pred_at_censored": [
+          0.0,
+          0.1438846302573239
+        ],
+        "uncensored_xc": 7.66251866494553
+      },
+      "Sqrt": {
+        "tobit_AIC": -20.32220630720319,
+        "tobit_nll": -11.161103153601594,
+        "tobit_pred_at_censored": [
+          0.0,
+          0.0
+        ],
+        "tobit_xc": 5.34289009060063,
+        "uncensored_R2": 0.966859585418011,
+        "uncensored_RMSE": 0.03518036429345058,
+        "uncensored_pred_at_censored": [
+          0.0,
+          0.0
+        ],
+        "uncensored_xc": 5.342889902674934
+      }
+    },
+    "drho0": {
+      "AG": {
+        "tobit_AIC": 208.39898036035436,
+        "tobit_nll": 103.19949018017718,
+        "tobit_pred_at_censored": [
+          0.9097683078158972,
+          0.0
+        ],
+        "tobit_xc": 0.6830263310266712,
+        "uncensored_R2": -1.2043803731340645,
+        "uncensored_RMSE": 0.28692251669963736,
+        "uncensored_pred_at_censored": [
+          0.9361553812771148,
+          0.2660797151401521
+        ],
+        "uncensored_xc": 0.9610810409103999
+      },
+      "Hyperbolic_DirtyS_EK": {
+        "tobit_AIC": 102.41392993918107,
+        "tobit_nll": 50.20696496959054,
+        "tobit_pred_at_censored": [
+          0.6752693139354321,
+          0.17770448866626423
+        ],
+        "tobit_xc": 0.18234291636757344,
+        "uncensored_R2": 0.00034744775064454725,
+        "uncensored_RMSE": 0.19321725296356163,
+        "uncensored_pred_at_censored": [
+          0.697418211556915,
+          0.19324524837437176
+        ],
+        "uncensored_xc": 0.20210902655925783
+      },
+      "Linear": {
+        "tobit_AIC": 193.8054442013364,
+        "tobit_nll": 95.9027221006682,
+        "tobit_pred_at_censored": [
+          0.8768798459733244,
+          0.0
+        ],
+        "tobit_xc": 0.7122067113480173,
+        "uncensored_R2": -0.983131242027897,
+        "uncensored_RMSE": 0.2721429523555183,
+        "uncensored_pred_at_censored": [
+          0.9156091714570584,
+          0.18795806561333073
+        ],
+        "uncensored_xc": 1.0390584085257695
+      },
+      "Sqrt": {
+        "tobit_AIC": 189.97881643545557,
+        "tobit_nll": 93.98940821772779,
+        "tobit_pred_at_censored": [
+          0.8251843444527641,
+          0.0
+        ],
+        "tobit_xc": 0.27481988524275264,
+        "uncensored_R2": -1.3572259861178186,
+        "uncensored_RMSE": 0.29670302476631755,
+        "uncensored_pred_at_censored": [
+          0.9340014208503471,
+          0.0
+        ],
+        "uncensored_xc": 0.6869795943970053
+      }
+    }
+  },
+  "loocv_AG": {
+    "dTheta_K": {
+      "AG_RMSE": 0.20982251094219137,
+      "n_points": 10
+    },
+    "dose": {
+      "AG_RMSE": 0.1094947129826047,
+      "n_points": 10
+    },
+    "drho0": {
+      "AG_RMSE": 0.2713768150894566,
+      "n_points": 10
+    }
+  },
+  "per_sample": {
+    "S1": {
+      "A0_mOhm_cm_K": 0.00099004,
+      "AG_tobit_dTheta_c_K": 48.35609101141721,
+      "Tc0_K": 16.5029,
+      "Theta0_K": 108.54207910791483,
+      "dTc_dDose_all_K_per_Ccm2": -2.054981935483869,
+      "dTc_dDose_uncensored_K_per_Ccm2": -2.0392076923076927,
+      "implied_Planckian_alpha_P": 0.6019735042813654,
+      "max_A_ratio": 1.0303321077936247,
+      "rho0_pristine": 0.107461
+    },
+    "S2": {
+      "A0_mOhm_cm_K": 0.00053996,
+      "AG_tobit_dTheta_c_K": 77.91029636807326,
+      "Tc0_K": 13.547,
+      "Theta0_K": 140.83635824875915,
+      "dTc_dDose_all_K_per_Ccm2": -2.0752693768224053,
+      "dTc_dDose_uncensored_K_per_Ccm2": -1.7756438852592915,
+      "implied_Planckian_alpha_P": 0.3067019724225581,
+      "max_A_ratio": 7.259871101563079,
+      "rho0_pristine": 0.076046
+    },
+    "S3": {
+      "A0_mOhm_cm_K": 0.00086001,
+      "AG_tobit_dTheta_c_K": 89.60451035732235,
+      "Tc0_K": 14.4529,
+      "Theta0_K": 123.67530610109185,
+      "dTc_dDose_all_K_per_Ccm2": -2.1017000000000006,
+      "dTc_dDose_uncensored_K_per_Ccm2": -2.1017000000000006,
+      "implied_Planckian_alpha_P": 0.28450730471784774,
+      "max_A_ratio": 1.197672120091627,
+      "rho0_pristine": 0.106362
+    },
+    "S4": {
+      "A0_mOhm_cm_K": 0.00238003,
+      "AG_tobit_dTheta_c_K": 151.16617046123548,
+      "Tc0_K": 12.843,
+      "Theta0_K": 137.31717667424363,
+      "dTc_dDose_all_K_per_Ccm2": -3.9319598285076687,
+      "dTc_dDose_uncensored_K_per_Ccm2": -3.9319598285076687,
+      "implied_Planckian_alpha_P": 0.14985808067264908,
+      "max_A_ratio": 1.5378041453258995,
+      "rho0_pristine": 0.326819
+    },
+    "S5": {
+      "A0_mOhm_cm_K": 0.00117998,
+      "AG_tobit_dTheta_c_K": 122.9143586515867,
+      "Tc0_K": 14.1458,
+      "Theta0_K": 128.41912574789404,
+      "dTc_dDose_all_K_per_Ccm2": -1.6314683198860929,
+      "dTc_dDose_uncensored_K_per_Ccm2": -1.6314683198860929,
+      "implied_Planckian_alpha_P": 0.20299866820093948,
+      "max_A_ratio": 1.6271207986576044,
+      "rho0_pristine": 0.151532
+    },
+    "S6": {
+      "A0_mOhm_cm_K": 0.006529989999999999,
+      "AG_tobit_dTheta_c_K": 101.11135947987866,
+      "Tc0_K": 14.1139,
+      "Theta0_K": 151.116157911421,
+      "dTc_dDose_all_K_per_Ccm2": -2.05514,
+      "dTc_dDose_uncensored_K_per_Ccm2": -2.05514,
+      "implied_Planckian_alpha_P": 0.24621549508543805,
+      "max_A_ratio": 1.2143847080929682,
+      "rho0_pristine": 0.986787
+    }
+  },
+  "pristine_correlations": {
+    "A0_vs_Tc0": -0.18238219776877776,
+    "Theta0_vs_Tc0": -0.7680888510596368,
+    "dTc_w0_vs_Tc0": -0.8034980648882732,
+    "n": 6,
+    "rho0_vs_Tc0": -0.1983041946827727
+  },
+  "scatter_metrics": {
+    "A_ratio_max_by_sample": {
+      "S1": 1.0303321077936247,
+      "S2": 7.259871101563079,
+      "S3": 1.197672120091627,
+      "S4": 1.5378041453258995,
+      "S5": 1.6271207986576044,
+      "S6": 1.2143847080929682
+    },
+    "Theta_ratio_high_dose_all6": [
+      1.7625278711188692,
+      1.666059398775145,
+      1.5345938266268369,
+      1.7428662164718867,
+      1.568075265893493,
+      1.5842611581230408
+    ],
+    "Theta_ratio_high_dose_max": 1.7625278711188692,
+    "Theta_ratio_high_dose_min": 1.5345938266268369,
+    "dTheta_S1_8C_K": 82.76636050897419,
+    "dTheta_S2_6p56C_K": 93.80538010084948,
+    "dTheta_S2_over_S1_at_suppression": 1.133375679732569,
+    "dTheta_S6_5C_K": 88.29130143243114,
+    "drho0_S2_over_S1_at_suppression": 9.62239556604742,
+    "drho0_S6_over_S1": 10.397151231083287
+  },
+  "sympy_invariance_verified": true,
+  "theorem": "T2: Scale-invariant Planckian-ratio collapse Theta_rho = rho_0 / (d rho/dT)"
+}

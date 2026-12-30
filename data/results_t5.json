@@ -1,0 +1,293 @@
+{
+  "d_optimal_det_gain_vs_uniform": 15.152645200058059,
+  "designs": {
+    "Design_A_Ranna_S1_Tc_only": {
+      "condition_number": null,
+      "cramer_rao_std": {
+        "eta": null,
+        "inv_kappa0": null,
+        "x_c": null
+      },
+      "det_fisher": 0.0,
+      "doses_g": [
+        0.0,
+        0.125,
+        0.5,
+        0.99
+      ],
+      "eigenvalues": [
+        0.0,
+        364.93476122358845,
+        5991.875857633146
+      ],
+      "fisher_matrix": [
+        [
+          5968.028249025648,
+          -365.54121585441544,
+          0.0
+        ],
+        [
+          -365.54121585441544,
+          388.78236983108644,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0
+        ]
+      ],
+      "min_LRT_Z_sigma": 0.0,
+      "pairwise_LRT_Z_sigma": {
+        "H1_PureAG_Born__vs__H2_PureAG_Unitary": 0.0,
+        "H1_PureAG_Born__vs__H3_Coupled_AG_BKT_k3p4": 6.603734054392552,
+        "H1_PureAG_Born__vs__H4_DirtyS_EK": 12.01440321651708,
+        "H1_PureAG_Born__vs__H5_InhomAG_eta0p20": 0.0,
+        "H2_PureAG_Unitary__vs__H3_Coupled_AG_BKT_k3p4": 6.603734054392552,
+        "H2_PureAG_Unitary__vs__H4_DirtyS_EK": 12.01440321651708,
+        "H2_PureAG_Unitary__vs__H5_InhomAG_eta0p20": 0.0,
+        "H3_Coupled_AG_BKT_k3p4__vs__H4_DirtyS_EK": 13.88435670624407,
+        "H3_Coupled_AG_BKT_k3p4__vs__H5_InhomAG_eta0p20": 6.603734054392552,
+        "H4_DirtyS_EK__vs__H5_InhomAG_eta0p20": 12.01440321651708
+      },
+      "rank": 2,
+      "sigmas": {
+        "Tc": 0.03,
+        "rhos": null,
+        "w": null
+      }
+    },
+    "Design_B_Transport_Tc_plus_dTc_8doses": {
+      "condition_number": 282.6807207663414,
+      "cramer_rao_std": {
+        "eta": 0.005428657447386613,
+        "inv_kappa0": 0.03473061889200898,
+        "x_c": 0.01218994625092582
+      },
+      "det_fisher": 1280111870199.9778,
+      "doses_g": [
+        0.0,
+        0.125,
+        0.25,
+        0.4,
+        0.55,
+        0.7,
+        0.82,
+        0.92
+      ],
+      "eigenvalues": [
+        809.6056356904638,
+        6908.832910534462,
+        228859.90463347232
+      ],
+      "fisher_matrix": [
+        [
+          39963.80510229367,
+          -1063.2374459877376,
+          -79211.85530263104
+        ],
+        [
+          -1063.2374459877376,
+          972.2743459897677,
+          0.0
+        ],
+        [
+          -79211.85530263104,
+          0.0,
+          195642.2637314138
+        ]
+      ],
+      "min_LRT_Z_sigma": 0.0,
+      "pairwise_LRT_Z_sigma": {
+        "H1_PureAG_Born__vs__H2_PureAG_Unitary": 0.0,
+        "H1_PureAG_Born__vs__H3_Coupled_AG_BKT_k3p4": 10.460562167412679,
+        "H1_PureAG_Born__vs__H4_DirtyS_EK": 9.948327094913497,
+        "H1_PureAG_Born__vs__H5_InhomAG_eta0p20": 78.1485656777017,
+        "H2_PureAG_Unitary__vs__H3_Coupled_AG_BKT_k3p4": 10.460562167412679,
+        "H2_PureAG_Unitary__vs__H4_DirtyS_EK": 9.948327094913497,
+        "H2_PureAG_Unitary__vs__H5_InhomAG_eta0p20": 78.1485656777017,
+        "H3_Coupled_AG_BKT_k3p4__vs__H4_DirtyS_EK": 14.76096422918342,
+        "H3_Coupled_AG_BKT_k3p4__vs__H5_InhomAG_eta0p20": 78.84555585662619,
+        "H4_DirtyS_EK__vs__H5_InhomAG_eta0p20": 78.77923285656853
+      },
+      "rank": 3,
+      "sigmas": {
+        "Tc": 0.03,
+        "rhos": null,
+        "w": 0.08
+      }
+    },
+    "Design_C_Joint_Transport_plus_MI_8doses": {
+      "condition_number": 275.337849824998,
+      "cramer_rao_std": {
+        "eta": 0.005097346200441557,
+        "inv_kappa0": 0.03436241080762065,
+        "x_c": 0.011283661137353173
+      },
+      "det_fisher": 1494002883070.7214,
+      "doses_g": [
+        0.0,
+        0.125,
+        0.25,
+        0.4,
+        0.55,
+        0.7,
+        0.82,
+        0.92
+      ],
+      "eigenvalues": [
+        831.8100803376216,
+        7842.186400534928,
+        229028.79898291954
+      ],
+      "fisher_matrix": [
+        [
+          41088.257386388555,
+          -1063.2374459877376,
+          -79211.85530263104
+        ],
+        [
+          -1063.2374459877376,
+          972.2743459897677,
+          0.0
+        ],
+        [
+          -79211.85530263104,
+          0.0,
+          195642.2637314138
+        ]
+      ],
+      "min_LRT_Z_sigma": 10.460562167412679,
+      "pairwise_LRT_Z_sigma": {
+        "H1_PureAG_Born__vs__H2_PureAG_Unitary": 14.536560894515356,
+        "H1_PureAG_Born__vs__H3_Coupled_AG_BKT_k3p4": 17.909074892306933,
+        "H1_PureAG_Born__vs__H4_DirtyS_EK": 13.540642255545356,
+        "H1_PureAG_Born__vs__H5_InhomAG_eta0p20": 79.48905534802894,
+        "H2_PureAG_Unitary__vs__H3_Coupled_AG_BKT_k3p4": 10.460562167412679,
+        "H2_PureAG_Unitary__vs__H4_DirtyS_EK": 18.437626322317513,
+        "H2_PureAG_Unitary__vs__H5_InhomAG_eta0p20": 78.1485656777017,
+        "H3_Coupled_AG_BKT_k3p4__vs__H4_DirtyS_EK": 21.421085812564638,
+        "H3_Coupled_AG_BKT_k3p4__vs__H5_InhomAG_eta0p20": 78.84555585662619,
+        "H4_DirtyS_EK__vs__H5_InhomAG_eta0p20": 80.29411175100869
+      },
+      "rank": 3,
+      "sigmas": {
+        "Tc": 0.03,
+        "rhos": 0.04,
+        "w": 0.08
+      }
+    },
+    "Design_D_Optimal_Dosing_Joint_8doses": {
+      "condition_number": 1114.5307423323127,
+      "cramer_rao_std": {
+        "eta": 0.0031953093093385013,
+        "inv_kappa0": 0.03837102711856135,
+        "x_c": 0.0038181068984920992
+      },
+      "det_fisher": 22638095615034.47,
+      "doses_g": [
+        0.0,
+        0.2,
+        0.45,
+        0.65,
+        0.78,
+        0.86,
+        0.92,
+        0.96
+      ],
+      "eigenvalues": [
+        678.8337064504145,
+        44077.91477492264,
+        756581.0347703757
+      ],
+      "fisher_matrix": [
+        [
+          331190.30873164686,
+          -1299.9676660933155,
+          -349491.89614731685
+        ],
+        [
+          -1299.9676660933155,
+          702.9943263597271,
+          0.0
+        ],
+        [
+          -349491.89614731685,
+          0.0,
+          469444.4801937422
+        ]
+      ],
+      "min_LRT_Z_sigma": 9.115013426482037,
+      "pairwise_LRT_Z_sigma": {
+        "H1_PureAG_Born__vs__H2_PureAG_Unitary": 12.89714510863718,
+        "H1_PureAG_Born__vs__H3_Coupled_AG_BKT_k3p4": 15.79303079583497,
+        "H1_PureAG_Born__vs__H4_DirtyS_EK": 19.16399444949491,
+        "H1_PureAG_Born__vs__H5_InhomAG_eta0p20": 123.47618993457341,
+        "H2_PureAG_Unitary__vs__H3_Coupled_AG_BKT_k3p4": 9.115013426482037,
+        "H2_PureAG_Unitary__vs__H4_DirtyS_EK": 23.92399243128366,
+        "H2_PureAG_Unitary__vs__H5_InhomAG_eta0p20": 122.80078635255397,
+        "H3_Coupled_AG_BKT_k3p4__vs__H4_DirtyS_EK": 27.448436071135678,
+        "H3_Coupled_AG_BKT_k3p4__vs__H5_InhomAG_eta0p20": 123.13860726259068,
+        "H4_DirtyS_EK__vs__H5_InhomAG_eta0p20": 125.10951419719333
+      },
+      "rank": 3,
+      "sigmas": {
+        "Tc": 0.03,
+        "rhos": 0.04,
+        "w": 0.08
+      }
+    }
+  },
+  "fiducial_theta": {
+    "eta": 0.1,
+    "inv_kappa0": 0.29411764705882354,
+    "kappa0": 3.4,
+    "x_c": 1.0
+  },
+  "hirschfeld_goldenfeld_Tstar_unitary_Tc0_14p2K": [
+    {
+      "Delta0_K": 29.30528349859079,
+      "T_star_unitary_K": 7.488994798141793,
+      "dos_zero_over_N0": 0.22547881290423405,
+      "g": 0.05,
+      "gamma0_K": 2.778081267229916
+    },
+    {
+      "Delta0_K": 28.235322041034888,
+      "T_star_unitary_K": 8.931590066478623,
+      "dos_zero_over_N0": 0.3054724496004648,
+      "g": 0.1,
+      "gamma0_K": 4.101178139672106
+    },
+    {
+      "Delta0_K": 26.09937740318606,
+      "T_star_unitary_K": 10.409770927342283,
+      "dos_zero_over_N0": 0.41573315747227096,
+      "g": 0.2,
+      "gamma0_K": 6.0269281391499945
+    },
+    {
+      "Delta0_K": 23.93640653121338,
+      "T_star_unitary_K": 11.123146607725971,
+      "dos_zero_over_N0": 0.5009123624685733,
+      "g": 0.3,
+      "gamma0_K": 7.503090519066611
+    },
+    {
+      "Delta0_K": 19.415598285994797,
+      "T_star_unitary_K": 11.410658713654643,
+      "dos_zero_over_N0": 0.6434817230754067,
+      "g": 0.5,
+      "gamma0_K": 9.73451838372713
+    },
+    {
+      "Delta0_K": 14.370736218568542,
+      "T_star_unitary_K": 10.582382744522347,
+      "dos_zero_over_N0": 0.7752593161033019,
+      "g": 0.7,
+      "gamma0_K": 11.311800252974415
+    }
+  ],
+  "mi_stiffness_precision_gain_on_inv_kappa0": 1.0004099510735955,
+  "theorem": "T5: Joint 3x3 Fisher-information identifiability and optimal experimental design"
+}

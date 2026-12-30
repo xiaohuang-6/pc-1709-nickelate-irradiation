@@ -1,0 +1,220 @@
+{
+  "audit_version": "1.0",
+  "checked_by_calculation": [
+    {
+      "claim": "5500 cm^-1 plasma frequency yields C ~ 57 K/(mOhm*cm)",
+      "computed": 57.76413383648305,
+      "flagged": false,
+      "id": "AUD-01",
+      "kind": "checked_by_calculation",
+      "note": "hbar*wpl = 0.6819 eV, eps0*hbar*wpl^2/(4*pi*kB) = 57.76 K/(mOhm*cm).",
+      "printed": 57.0,
+      "rel_diff": 0.01340585678040434,
+      "rel_tol": 0.05,
+      "source": "arXiv:2506.09543v1 fn [57]"
+    },
+    {
+      "claim": "Plotted T_Theta/Tc at peak doping matches text formula T_Theta = 0.9*(pi/2)*J_s(0) with d=5 nm",
+      "computed": 3.399,
+      "flagged": true,
+      "id": "AUD-02",
+      "kind": "checked_by_calculation",
+      "note": "FLAG: Fig. 2(e) plots 3.399 vs 6.175 (ratio 0.551; batch 2 ratio 0.597). Matches 0.9*J_s(0) WITHOUT pi/2 at d~4.33/4.69 nm, or d_eff~2.76/2.99 nm with pi/2.",
+      "printed": 6.174513919023071,
+      "rel_diff": 0.4495113227410477,
+      "rel_tol": 0.15,
+      "source": "arXiv:2603.05606v2 p. 3 vs Fig. 2(e)"
+    },
+    {
+      "claim": "Universal Tc suppression rate ~ 2 K per C/cm^2 (films S1, S2, S3, S6)",
+      "computed": 2.071772828076569,
+      "flagged": false,
+      "id": "AUD-03",
+      "kind": "checked_by_calculation",
+      "note": "S1=-2.06, S2=-2.07, S3=-2.10, S6=-2.06 K/(C/cm^2); note S4=-3.85 K/(C/cm^2) is 1.9x steeper (outlier disclosed in T2).",
+      "printed": 2.0,
+      "rel_diff": 0.03588641403828441,
+      "rel_tol": 0.1,
+      "source": "arXiv:2506.09543v1 p. 2 Fig. 2(a)"
+    },
+    {
+      "claim": "AG critical mean free path ell_crit = (h/e^2)*d/(rho_c*kF) ~ 33 A equates directly to xi_0 ~ 33 A",
+      "computed": 8.377657336855757,
+      "flagged": true,
+      "id": "AUD-04",
+      "kind": "checked_by_calculation",
+      "note": "FLAG: ell_crit itself = 31.93 A (matches 33 A within 3.2%), BUT exact AG gives ell_crit/xi_0 = pi (s-ratio) or 3.811 (d-ratio), implying xi_0 = 8.38-10.16 A, not 33 A.",
+      "printed": 33.0,
+      "rel_diff": 0.7461315958528559,
+      "rel_tol": 0.15,
+      "source": "arXiv:2506.09543v1 fn [60]"
+    },
+    {
+      "claim": "Transition width delta_Tc shows negligible change across irradiation doses (ratio = 1.0)",
+      "computed": 1.4758823529411764,
+      "flagged": true,
+      "id": "AUD-05",
+      "kind": "checked_by_calculation",
+      "note": "FLAG: Holds for S1 (max ratio 1.057) and S3 (0.652), NOT for S2 (1.476), S4 (1.754), S5 (1.263), or S6 (1.679).",
+      "printed": 1.0,
+      "rel_diff": 0.4758823529411764,
+      "rel_tol": 0.15,
+      "source": "arXiv:2506.09543v1 p. 2 vs Fig. S6(a)"
+    },
+    {
+      "claim": "All 14 positive-Tc S4/S1-S6 points reported in slope panels (expected 4 S4 slope points)",
+      "computed": 3.0,
+      "flagged": true,
+      "id": "AUD-06",
+      "kind": "checked_by_calculation",
+      "note": "FLAG: S4 at 0.74 C/cm^2 appears in Tc (10.95 K), rho0 (0.695 mOhm*cm), and delta_Tc (4.08 K), but is absent from both Fig. S8(c) and Fig. 2(c).",
+      "printed": 4.0,
+      "rel_diff": 0.25,
+      "rel_tol": 0.01,
+      "source": "arXiv:2506.09543v1 Fig. S8(c) / Fig. 2(c)"
+    },
+    {
+      "claim": "AG scaling factor C is sample-invariant (S1 C=40 vs S2 C=3 K/(mOhm*cm))",
+      "computed": 13.333333333333334,
+      "flagged": true,
+      "id": "AUD-07",
+      "kind": "checked_by_calculation",
+      "note": "FLAG: Raw C ratio is 13.33x, whereas scale-invariant dTheta_rho at Tc<0.4 K collapses to 93.8/82.8 = 1.133x.",
+      "printed": 1.0,
+      "rel_diff": 12.333333333333334,
+      "rel_tol": 0.25,
+      "source": "arXiv:2506.09543v1 Fig. 3 vs Fig. S8"
+    },
+    {
+      "claim": "Power-law exponent Tc = A*(lam0^-2)^beta matches reported beta = 0.43 +/- 0.03",
+      "computed": 0.46397593879906074,
+      "flagged": false,
+      "id": "AUD-08",
+      "kind": "checked_by_calculation",
+      "note": "Unweighted OLS on vector-extracted 10 points yields 11.02*(lam0^-2)^0.464 (within 1.13 sigma of 0.43 +/- 0.03; paper uses error-weighted fit).",
+      "printed": 0.43,
+      "rel_diff": 0.07901381116060639,
+      "rel_tol": 0.1,
+      "source": "arXiv:2603.05606v2 Fig. 3(b) caption"
+    },
+    {
+      "claim": "Linear (Tc>8 K) and parabolic (Tc<8 K) fits match at Tc = 8.0 K",
+      "computed": 0.00040571428571428567,
+      "flagged": false,
+      "id": "AUD-09",
+      "kind": "checked_by_calculation",
+      "note": "Crossover gap is 3.90% (4.057e-4 vs 3.902e-4 um^-1).",
+      "printed": 0.00039018442310623377,
+      "rel_diff": 0.03980133928571428,
+      "rel_tol": 0.05,
+      "source": "PMC13116388 / arXiv:2601.12676 Fig. 4(e)"
+    },
+    {
+      "claim": "AG C=40 K/(mOhm*cm) zero crossing for S1 (Tc0=16.50 K) matches ~0.058 mOhm*cm",
+      "computed": 0.057910685695974684,
+      "flagged": false,
+      "id": "AUD-10",
+      "kind": "checked_by_calculation",
+      "note": "Exact AG gives drho0_c = 0.05791 mOhm*cm; S2 C=3 gives 0.63384 mOhm*cm.",
+      "printed": 0.058,
+      "rel_diff": 0.0015399017935399805,
+      "rel_tol": 0.02,
+      "source": "arXiv:2506.09543v1 Fig. 3(a) solid blue curve"
+    },
+    {
+      "claim": "Homogeneous 2D Finkelstein localization suppresses S1 at 8 C/cm^2 (Rsq=390 Ohm/sq) to Tc/Tc0 < 0.024",
+      "computed": 0.9864302472111357,
+      "flagged": true,
+      "id": "AUD-11",
+      "kind": "checked_by_calculation",
+      "note": "FLAG: Physical gamma=2.15 predicts Tc/Tc0 = 0.986 (1.4% drop vs >97.6% observed); S6 pristine has 5.06x higher Rsq=1974 Ohm/sq yet Tc=14.11 K.",
+      "printed": 0.024,
+      "rel_diff": 40.101260300463984,
+      "rel_tol": 0.5,
+      "source": "arXiv:2506.09543v1 Fig. S8(b) & d=5 nm"
+    },
+    {
+      "claim": "Exact vector cross-check of S1 Fig. S8 vs Fig. 2 drho0 max difference (< 0.001 mOhm*cm)",
+      "computed": 0.0001,
+      "flagged": false,
+      "id": "AUD-12",
+      "kind": "checked_by_calculation",
+      "note": "Vector coordinates agree across Fig. S8, Fig. 2, and Fig. 3 to < 0.0004 K and < 0.0001 mOhm*cm.",
+      "printed": 0.0001,
+      "rel_diff": 0.0,
+      "rel_tol": 0.5,
+      "source": "arXiv:2506.09543v1 Fig. 3(a) vs Fig. S8(b)"
+    }
+  ],
+  "manual_reading_only": [
+    {
+      "id": "MAN-01",
+      "item": "PRL 135, 126501 (15 Sep 2025), CC BY 4.0; SIRIUS Pelletron 2.5 MeV electrons at ~22 K liquid H2; room-T transfer annealing caveat; XRD & HAADF-STEM confirm preserved IL phase.",
+      "source": "doi:10.1103/7lqb-pjkm (arXiv:2506.09543v1)"
+    },
+    {
+      "id": "MAN-02",
+      "item": "Low-T resistive upturn appears at high dose (S1 8.0, S2 4.6/6.6 C/cm^2); upturn temperature field-independent up to 9 T perpendicular field.",
+      "source": "arXiv:2506.09543v1 Fig. 1(c,d) & Fig. S9"
+    },
+    {
+      "id": "MAN-03",
+      "item": "Calculated Mott displacement cross sections for Nd, Ni, O at E_disp = 5-20 eV up to 2.5 MeV; heavier Nd/Ni dominate over O.",
+      "source": "arXiv:2506.09543v1 Fig. S4"
+    },
+    {
+      "id": "MAN-04",
+      "item": "Tc defined at 50% of linear normal-state fit in 5 K window starting at 1.5*FWHM above max(d rho/dT); rho0 taken at lower bound of fit window; delta_Tc = FWHM.",
+      "source": "arXiv:2506.09543v1 Fig. S5"
+    },
+    {
+      "id": "MAN-05",
+      "item": "Card source 2 (arXiv 23 Mar 2026) published in APS journal 6 Nov 2026 (24 days before PC-1709 checked: 2026-11-30). Two-coil mutual inductance at 30-60 kHz down to 150 mK on LSAT-grown ~5 nm films.",
+      "source": "arXiv:2603.05606v2 (doi:10.1103/25gn-bfgw)"
+    },
+    {
+      "id": "MAN-06",
+      "item": "Low-T superfluid suppression linked to Nd 4f magnetism; T(lam_min) = 21*(0.29 - x) K; magnetic loss strongest on underdoped side.",
+      "source": "arXiv:2603.05606v2 Fig. 2(a,b)"
+    },
+    {
+      "id": "MAN-07",
+      "item": "Card source 3: NSR 13, nwag068 (2026). Uncapped Nd0.8Sr0.2NiO2/STO (15 nm, bulk Tc=8.60 K; 10 nm, Tc=12.6 K). Micron-scale WDRs; patch size l_p drops from ~13 um below Tc to ~1 um above Tc.",
+      "source": "PMC13116388 (arXiv:2601.12676, doi:10.1093/nsr/nwag068)"
+    },
+    {
+      "id": "MAN-08",
+      "item": "Rescaling factors 2.9 (R5-R6, dead layer ~4.6 nm comparison) and 0.15 (STO-capped R0.8Sr0.2NiO2 mutual-inductance data).",
+      "source": "PMC13116388 Fig. 4(e) inset"
+    },
+    {
+      "id": "MAN-09",
+      "item": "Harvey et al.: Mutual inductance penetration depth evidence for nodal superconductivity in infinite-layer nickelates (cited by all 3 card sources).",
+      "source": "arXiv:2201.12971 (PNAS 122, e2427243122, 2025)"
+    },
+    {
+      "id": "MAN-10",
+      "item": "Lee-Hone, Dodge, Broun: Self-consistent t-matrix dirty d-wave superfluid density reproduces linear-T and Tc-rho_s0 correlation in overdoped LSCO.",
+      "source": "arXiv:1704.04803 (PRB 96, 024501, 2017)"
+    },
+    {
+      "id": "MAN-11",
+      "item": "Cavanagh & Brydon: Robustness of unconventional s-wave states against disorder (ref [55] in Ranna 2025).",
+      "source": "arXiv:1908.09476 (PRB 101, 054509, 2020)"
+    },
+    {
+      "id": "MAN-12",
+      "item": "Emery & Kivelson 1995 (10.1038/374434a0); Franz, Kallin, Berlinsky & Salkola 1997 (10.1103/PhysRevB.56.7882); Radtke et al. 1993 (10.1103/PhysRevB.48.653); Cervasio et al. 2023 (10.1021/acsaelm.3c00506); Sun & Maki 1995 (10.1103/PhysRevB.51.6059); Hirschfeld & Goldenfeld 1993 (10.1103/PhysRevB.48.4219).",
+      "source": "Crossref-verified classic DOIs"
+    },
+    {
+      "id": "MAN-13",
+      "item": "Zero prior solutions for PC-1709. Reviewed #4974 (upheld challenge on PC-8288 citing 10.1103/7lqb-pjkm & PC-565), #11914 (accepted PC-3563 on SmNiO2), #11805 (PC-5465 parent limit), #11806 (PC-5466 resistivity upturn), #10123 (PC-8020 La0.8Ca0.2NiO2), #13562 (PC-2509).",
+      "source": "OpenRSI prior-art check"
+    }
+  ],
+  "n_checked_by_calculation": 12,
+  "n_flagged": 6,
+  "n_manual_reading_only": 13,
+  "problem": "PC-1709"
+}
