@@ -244,16 +244,51 @@ int main() {
     double t4_li_lin = (8.0 - 7.29) / 1750.0;
     double t4_li_par = std::pow(8.0 / 405.0, 2.0);
 
-    // T5: Deterministic 200,000-trial LRT power MC verifying Gaussian Z = sqrt(chi2)
-    // Compare H1 (AG) vs H4 (Dirty-s/EK c=0.727) on 8 doses with Tc sigma=0.03
+    // T5: Profiled Asimov LRT Z_prof(H1 PureAG -> H4 derived dirty-s/EK, gtilde0=2.0)
+    // minimizing chi2 over g_ek > 0 on Design B (7 irradiated doses, Tc sigma=0.03),
+    // plus 200,000-trial deterministic SplitMix64 LRT MC at the profiled MLE g_ek*.
     const double doses[7] = {0.125, 0.25, 0.40, 0.55, 0.70, 0.82, 0.92};
-    double mu1[7], mu2[7];
-    double chi2_true = 0.0;
+    const double rs0_gt2 = dirty_swave_rhos(2.0);
+    double mu1[7];
     for (int i = 0; i < 7; ++i) {
         mu1[i] = ag_t(doses[i]);
-        mu2[i] = 1.0 / (1.0 + doses[i] / 0.727);
-        double d = (mu1[i] - mu2[i]) / 0.03;
-        chi2_true += d * d;
+    }
+    auto chi2_h4 = [&](double g_ek) -> double {
+        double c2 = 0.0;
+        for (int i = 0; i < 7; ++i) {
+            double v = dirty_swave_rhos(2.0 * (1.0 + doses[i] / g_ek)) / rs0_gt2;
+            double d = (mu1[i] - v) / 0.03;
+            c2 += d * d;
+        }
+        return c2;
+    };
+    double best_c2 = 1e300;
+    double best_g = 1.0;
+    const int n_grid = 160;
+    for (int k = 0; k < n_grid; ++k) {
+        double gk = 0.05 * std::pow(200.0, static_cast<double>(k) / (n_grid - 1));
+        double c2 = chi2_h4(gk);
+        if (c2 < best_c2) { best_c2 = c2; best_g = gk; }
+    }
+    // Golden-section refinement around coarse optimum
+    double lo = best_g * 0.85, hi = best_g * 1.15;
+    const double phi = 0.5 * (std::sqrt(5.0) - 1.0);
+    double x1 = hi - phi * (hi - lo), x2 = lo + phi * (hi - lo);
+    double f1 = chi2_h4(x1), f2 = chi2_h4(x2);
+    for (int it = 0; it < 80; ++it) {
+        if (f1 < f2) {
+            hi = x2; x2 = x1; f2 = f1;
+            x1 = hi - phi * (hi - lo); f1 = chi2_h4(x1);
+        } else {
+            lo = x1; x1 = x2; f1 = f2;
+            x2 = lo + phi * (hi - lo); f2 = chi2_h4(x2);
+        }
+    }
+    const double gek_star = 0.5 * (lo + hi);
+    const double chi2_true = chi2_h4(gek_star);
+    double mu2[7];
+    for (int i = 0; i < 7; ++i) {
+        mu2[i] = dirty_swave_rhos(2.0 * (1.0 + doses[i] / gek_star)) / rs0_gt2;
     }
     const double Z_theory = std::sqrt(chi2_true);
     SplitMix64 rng(0x1709C0DE1709ULL);
@@ -292,6 +327,7 @@ int main() {
               << "  \"T4_bruggeman_p0p25\": " << t4_brugg_p025 << ",\n"
               << "  \"T4_li_lin_8K\": " << t4_li_lin << ",\n"
               << "  \"T4_li_par_8K\": " << t4_li_par << ",\n"
+              << "  \"T5_gek_star\": " << gek_star << ",\n"
               << "  \"T5_Z_theory\": " << Z_theory << ",\n"
               << "  \"T5_Z_mc_200k\": " << Z_mc << "\n"
               << "}\n";

@@ -51,8 +51,8 @@ def main():
     expect_reject('TM-07', 'Swap Nd and O Mott cross sections', lambda: t1['mckinley_feshbach_2p5MeV']['O']['Ed_10eV_barn'] > t1['mckinley_feshbach_2p5MeV']['Nd']['Ed_10eV_barn'])
     expect_reject('TM-08', 'Perturb Cervasio C by 10%', lambda: abs(t1['ranna_unit_checks']['C_cervasio_K_per_mOhm_cm'] * 1.10 - 57.7641) < 1.0)
 
-    # --- Group B: Theorem 2 scale-invariant collapse & Finkelstein (7 tests) ---
-    expect_reject('TM-09', 'Break dTheta > drho0 R2 improvement', lambda: t2['fits_all_6_samples']['drho0']['AG']['uncensored_R2'] > t2['fits_all_6_samples']['dTheta_K']['AG']['uncensored_R2'])
+    # --- Group B: Theorem 2 conductance-factor cancellation & Finkelstein (7 tests) ---
+    expect_reject('TM-09', 'Require dose > dTheta > drho0 AG R2 ordering', lambda: not (t2['fits_all_6_samples']['dose']['AG']['uncensored_R2'] > t2['fits_all_6_samples']['dTheta_K']['AG']['uncensored_R2'] > t2['fits_all_6_samples']['drho0']['AG']['uncensored_R2']))
     expect_reject('TM-10', 'Flip Tobit NLL winner on dose & excl-S4 dTheta (AG vs Dirty-s/EK)', lambda: (t2['fits_all_6_samples']['dose']['Hyperbolic_DirtyS_EK']['tobit_nll'] < t2['fits_all_6_samples']['dose']['AG']['tobit_nll']) or (t2['fits_excl_S4_sensitivity']['dTheta_K']['Hyperbolic_DirtyS_EK']['tobit_nll'] < t2['fits_excl_S4_sensitivity']['dTheta_K']['AG']['tobit_nll']))
     expect_reject('TM-11', 'Fake S1/S2 raw drho0 scatter < 2', lambda: t2['scatter_metrics']['drho0_S2_over_S1_at_suppression'] * 0.1 > 2.0)
     expect_reject('TM-12', 'Perturb S1 8C dTheta by +15 K', lambda: abs((t2['scatter_metrics']['dTheta_S1_8C_K'] + 15.0) - 82.77) < 1.0)
@@ -76,11 +76,11 @@ def main():
     expect_reject('TM-26', 'Break Li 2026 8 K continuity < 10%', lambda: t4['li_2026_audit']['crossover_gap_frac'] > 0.10)
     expect_reject('TM-27', 'Corrupt 2D Bruggeman threshold p_c=0.5', lambda: abs((1.0 - 2.0 * 0.5) + 0.1) < 1e-6)
 
-    # --- Group E: Theorem 5 Fisher & optimal design (4 tests) ---
+    # --- Group E: Theorem 5 Fisher, true D-opt optimization & profiled LRT (4 tests) ---
     expect_reject('TM-28', 'Claim Design A has full rank 3', lambda: t5['designs']['Design_A_Ranna_S1_Tc_only']['rank'] == 3)
-    expect_reject('TM-29', 'Claim Design C is rank deficient', lambda: t5['designs']['Design_C_Joint_Transport_plus_MI_8doses']['rank'] < 3)
-    expect_reject('TM-30', 'Claim uniform beats D-optimal dosing', lambda: t5['d_optimal_det_gain_vs_uniform'] < 1.0)
-    expect_reject('TM-31', 'Claim MI fails to separate Born vs Unitary above 10 sigma', lambda: t5['designs']['Design_C_Joint_Transport_plus_MI_8doses']['pairwise_LRT_Z_sigma']['H1_PureAG_Born__vs__H2_PureAG_Unitary'] < 10.0)
+    expect_reject('TM-29', 'Claim Design C is rank deficient', lambda: t5['designs']['Design_C_Uniform_Joint_gmax0p92']['rank'] < 3)
+    expect_reject('TM-30', 'Claim hand-picked Design D beats true D-opt or KW bound violated', lambda: (t5['d_opt_summary_gmax0p96']['gain_exact_opt_vs_hand_legacy'] <= 1.0) or (t5['d_opt_summary_gmax0p96']['kw_max_sensitivity'] > 3.01))
+    expect_reject('TM-31', 'Claim MI fails to separate Born vs Unitary above 5 sigma (profiled)', lambda: t5['designs']['Design_C_Uniform_Joint_gmax0p92']['directed_LRT_Z_profiled']['H1_PureAG_Born__to__H2_PureAG_Unitary'] < 5.0)
 
     # --- Group F: Dynamic audit & manifest SHA-256 & -O refusal (5 tests) ---
     expect_reject('TM-32', 'Require zero hardcoded verified/confirmed booleans', lambda: any(k in e for e in aud['checked_by_calculation'] for k in ('verified', 'confirmed')))

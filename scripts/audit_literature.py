@@ -69,7 +69,7 @@ def main():
             'AUD-03', 'arXiv:2506.09543v1 p. 2 Fig. 2(a)',
             'Universal Tc suppression rate ~ 2 K per C/cm^2 (films S1, S2, S3, S6)',
             mean_4film_slope, 2.0, 0.10,
-            'S1=-2.06, S2=-2.07, S3=-2.10, S6=-2.06 K/(C/cm^2); note S4=-3.85 K/(C/cm^2) is 1.9x steeper (outlier disclosed in T2).',
+            'S1=-2.055, S2=-2.075, S3=-2.102, S6=-2.055 K/(C/cm^2); note S4=-3.932 K/(C/cm^2) is 1.9x steeper (outlier disclosed in T2).',
         ),
         calc_entry(
             'AUD-04', 'arXiv:2506.09543v1 fn [60]',
@@ -93,7 +93,7 @@ def main():
             'AUD-07', 'arXiv:2506.09543v1 Fig. 3 vs Fig. S8',
             'AG scaling factor C is sample-invariant (S1 C=40 vs S2 C=3 K/(mOhm*cm))',
             40.0 / 3.0, 1.0, 0.25,
-            f"FLAG: Raw C ratio is 13.33x, whereas scale-invariant dTheta_rho at Tc<0.4 K collapses to {t2['scatter_metrics']['dTheta_S2_6p56C_K']:.1f}/{t2['scatter_metrics']['dTheta_S1_8C_K']:.1f} = {t2['scatter_metrics']['dTheta_S2_over_S1_at_suppression']:.3f}x.",
+            f"FLAG: Raw C ratio is 13.33x, whereas dTheta_rho at Tc<0.4 K narrows to {t2['scatter_metrics']['dTheta_S2_6p56C_K']:.1f}/{t2['scatter_metrics']['dTheta_S1_8C_K']:.1f} = {t2['scatter_metrics']['dTheta_S2_over_S1_at_suppression']:.3f}x relative to drho0 (note raw dose remains tighter than dTheta_rho, and implied alpha_P varies 4.0x across films).",
         ),
         calc_entry(
             'AUD-08', 'arXiv:2603.05606v2 Fig. 3(b) caption',

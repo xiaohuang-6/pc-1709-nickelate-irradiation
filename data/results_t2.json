@@ -1165,6 +1165,15 @@
     "n": 6,
     "rho0_vs_Tc0": -0.1983041946827727
   },
+  "scaling_variable_assessment": {
+    "best_AG_variable": "dose",
+    "implied_alpha_P_max_all6": 0.6019735042813654,
+    "implied_alpha_P_min_all6": 0.14985808067264908,
+    "implied_alpha_P_ratio_max_over_min_all6": 4.01695725435267,
+    "implied_alpha_P_ratio_max_over_min_excl_S4": 2.9654061754015957,
+    "improvement_strictly_relative_to": "drho0",
+    "single_variable_collapse_across_films": false
+  },
   "scatter_metrics": {
     "A_ratio_max_by_sample": {
       "S1": 1.0303321077936247,
@@ -1192,5 +1201,5 @@
     "drho0_S6_over_S1": 10.397151231083287
   },
   "sympy_invariance_verified": true,
-  "theorem": "T2: Scale-invariant Planckian-ratio collapse Theta_rho = rho_0 / (d rho/dT)"
+  "theorem": "T2: Multiplicative conductance cancellation in Theta_rho = rho_0 / (d rho/dT) (improves over drho0; inferior to raw dose)"
 }

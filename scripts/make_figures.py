@@ -85,13 +85,13 @@ def main():
 
     axes[0].set_xlabel(r'$\Delta\rho_0$ (m$\Omega\cdot$cm)')
     axes[0].set_ylabel(r'$T_c / T_{c0}$')
-    axes[0].set_title(r'(a) Raw $\Delta\rho_0$ ($10.4\times$ scatter, $R^2_{\rm AG}=-0.52$)')
+    axes[0].set_title(r'(a) Raw $\Delta\rho_0$ ($10.4\times$ scatter, $R^2_{\rm AG}=-0.54$)')
     axes[0].set_ylim(-0.04, 1.08)
     axes[0].legend(ncol=2, fontsize=8)
 
     axes[1].set_xlabel(r'$\Delta\Theta_\rho = \Delta(\rho_0 / [\partial\rho/\partial T])$ (K)')
     axes[1].set_ylabel(r'$T_c / T_{c0}$')
-    axes[1].set_title(r'(b) Scale-invariant $\Delta\Theta_\rho$ ($R^2_{\rm AG}=+0.42$)')
+    axes[1].set_title(r'(b) $\Delta\Theta_\rho$ ($R^2_{\rm AG}=+0.42$; raw dose $=+0.74$)')
     axes[1].set_ylim(-0.04, 1.12)
     axes[1].set_xlim(-15, 118)
     axes[1].legend(fontsize=7.2, loc='lower left')
@@ -183,33 +183,33 @@ def main():
     axes[0].set_ylim(0.5, 2.2)
     axes[0].legend(ncol=2, fontsize=7.2, loc='upper left')
 
-    # Panel (b): Pairwise LRT Z (sigma) comparison across Designs A, B, C, D
+    # Panel (b): Directed PROFILED LRT Z_prof (sigma) comparison across Designs A, B, C, D_opt
     dkeys = [
         'Design_A_Ranna_S1_Tc_only',
         'Design_B_Transport_Tc_plus_dTc_8doses',
-        'Design_C_Joint_Transport_plus_MI_8doses',
-        'Design_D_Optimal_Dosing_Joint_8doses',
+        'Design_C_Uniform_Joint_gmax0p92',
+        'Design_D_Opt_Exact_gmax0p96',
     ]
-    dlabels = ['A: $T_c$\n(4 doses)', 'B: $T_c+\\delta T_c$\n(8 doses)', 'C: $+\\lambda_0^{-2}$\n(8 uniform)', 'D: $+\\lambda_0^{-2}$\n(8 optimal)']
+    dlabels = ['A: $T_c$\n(4 doses)', 'B: $T_c+\\delta T_c$\n(8 unif.)', 'C: $+\\lambda_0^{-2}$\n(8 unif. $\\leq$.92)', 'D$_\\mathrm{opt}$: $+\\lambda_0^{-2}$\n(KW opt. $\\leq$.96)']
     pairs = [
-        ('H1_PureAG_Born__vs__H2_PureAG_Unitary', 'Born vs Unit.'),
-        ('H2_PureAG_Unitary__vs__H3_Coupled_AG_BKT_k3p4', 'AG vs AG+BKT'),
-        ('H2_PureAG_Unitary__vs__H4_DirtyS_EK', 'AG vs Dirty-$s$/EK'),
-        ('H2_PureAG_Unitary__vs__H5_InhomAG_eta0p20', 'AG vs Inhom.'),
+        ('H1_PureAG_Born__to__H2_PureAG_Unitary', 'Born$\\to$Unit.'),
+        ('H3_Coupled_AG_BKT_k3p4__to__H2_PureAG_Unitary', 'AG+BKT$\\to$Unit.'),
+        ('H2_PureAG_Unitary__to__H4_DirtyS_EK', 'Unit.$\\to$Dirty-$s$/EK'),
+        ('H5_InhomAG_eta0p20__to__H2_PureAG_Unitary', 'Inhom.$\\to$Unit.'),
     ]
     xp = np.arange(len(dkeys))
     bw = 0.19
     for idx, (pkey, plbl) in enumerate(pairs):
-        vals = [t5['designs'][dk]['pairwise_LRT_Z_sigma'][pkey] for dk in dkeys]
+        vals = [max(0.05, t5['designs'][dk]['directed_LRT_Z_profiled'][pkey]) for dk in dkeys]
         axes[1].bar(xp + (idx - 1.5) * bw, vals, width=bw, label=plbl)
     axes[1].axhline(5.0, color='k', ls='--', lw=1.0, label=r'$5\sigma$ threshold')
     axes[1].set_xticks(xp)
-    axes[1].set_xticklabels(dlabels, fontsize=8.5)
-    axes[1].set_ylabel(r'Asimov LRT separation $Z$ ($\sigma$)')
-    axes[1].set_title(r'(b) Quantitative distinguishability across designs')
+    axes[1].set_xticklabels(dlabels, fontsize=8.0)
+    axes[1].set_ylabel(r'Profiled Asimov LRT $Z_{\rm prof}$ ($\sigma$)')
+    axes[1].set_title(r'(b) Profiled distinguishability across designs')
     axes[1].set_yscale('log')
     axes[1].set_ylim(0.1, 260.0)
-    axes[1].legend(fontsize=7.2, loc='upper left')
+    axes[1].legend(fontsize=6.9, loc='upper left')
 
     fig.tight_layout()
     fig.savefig('figures/fig3_inhomogeneity_and_design.png', dpi=160)

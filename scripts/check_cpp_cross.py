@@ -47,7 +47,7 @@ def main():
         ('T3_dirty_swave_2p0', cpp['T3_dirty_swave_2p0'], [r['rhos_ratio'] for r in t3['dirty_swave_exact_checks'] if r['g_Gamma_tot_over_Delta'] == 2.0][0], 1e-13),
         ('T4_li_lin_8K', cpp['T4_li_lin_8K'], t4['li_2026_audit']['lin_Lambda_inv_at_8K_um_inv'], 1e-15),
         ('T4_li_par_8K', cpp['T4_li_par_8K'], t4['li_2026_audit']['par_Lambda_inv_at_8K_um_inv'], 1e-15),
-        ('T5_Z_theory', cpp['T5_Z_theory'], t5['designs']['Design_B_Transport_Tc_plus_dTc_8doses']['pairwise_LRT_Z_sigma']['H1_PureAG_Born__vs__H4_DirtyS_EK'], 1e-11),
+        ('T5_Z_theory', cpp['T5_Z_theory'], t5['designs']['Design_B_Transport_Tc_plus_dTc_8doses']['directed_LRT_Z_profiled']['H1_PureAG_Born__to__H4_DirtyS_EK'], 1e-10),
     ]
 
     max_err_by_thm = {}

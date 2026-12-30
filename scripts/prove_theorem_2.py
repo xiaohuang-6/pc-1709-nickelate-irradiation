@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""Theorem 2: Scale-invariant Planckian-ratio collapse Theta_rho = rho_0 / (d rho/dT),
-censored Tobit likelihood across S1-S6, LOOCV, and Finkel'stein 2D localization falsification."""
+"""Theorem 2: Conductance-factor cancellation in Theta_rho = rho_0 / (d rho/dT)
+(improves relative to Delta rho_0, while raw dose remains tighter), censored Tobit
+likelihood across S1-S6, LOOCV, and Finkel'stein 2D localization falsification."""
 import json
 import math
 import os
@@ -280,16 +281,29 @@ def main():
         'S6_pristine_predicted_Tc_ratio_gamma5': finkelstein_tc_ratio(0.986787 * 2000.0, 5.0),
     }
 
-    # Verify key mathematical invariants (honest S4-inclusive & S4-excluded results!)
+    # Verify key mathematical invariants (honest S4-inclusive, S4-excluded, and dose > dTheta > drho0 ranking!)
+    alpha_vals = [v['implied_Planckian_alpha_P'] for v in per_sample.values() if v['implied_Planckian_alpha_P'] is not None]
+    alpha_noS4 = [v['implied_Planckian_alpha_P'] for k, v in per_sample.items() if k != 'S4' and v['implied_Planckian_alpha_P'] is not None]
     assert fits_all['dTheta_K']['AG']['uncensored_R2'] > fits_all['drho0']['AG']['uncensored_R2'] + 0.8
+    assert fits_all['dose']['AG']['uncensored_R2'] > fits_all['dTheta_K']['AG']['uncensored_R2'] + 0.25
+    assert fits_all['dose']['AG']['tobit_nll'] < fits_all['dTheta_K']['AG']['tobit_nll'] - 20.0
     assert fits_all['dose']['AG']['tobit_nll'] < fits_all['dose']['Hyperbolic_DirtyS_EK']['tobit_nll'] - 15.0
     assert fits_noS4['dTheta_K']['AG']['tobit_nll'] < fits_noS4['dTheta_K']['Hyperbolic_DirtyS_EK']['tobit_nll'] - 5.0
     assert fits_all['dTheta_K']['Hyperbolic_DirtyS_EK']['tobit_nll'] < fits_all['dTheta_K']['AG']['tobit_nll']
     assert fink['S1_8C_predicted_Tc_ratio_phys_gamma'] > 0.95
 
     out = {
-        'theorem': 'T2: Scale-invariant Planckian-ratio collapse Theta_rho = rho_0 / (d rho/dT)',
+        'theorem': 'T2: Multiplicative conductance cancellation in Theta_rho = rho_0 / (d rho/dT) (improves over drho0; inferior to raw dose)',
         'sympy_invariance_verified': True,
+        'scaling_variable_assessment': {
+            'single_variable_collapse_across_films': False,
+            'improvement_strictly_relative_to': 'drho0',
+            'best_AG_variable': 'dose',
+            'implied_alpha_P_min_all6': min(alpha_vals),
+            'implied_alpha_P_max_all6': max(alpha_vals),
+            'implied_alpha_P_ratio_max_over_min_all6': max(alpha_vals) / min(alpha_vals),
+            'implied_alpha_P_ratio_max_over_min_excl_S4': max(alpha_noS4) / min(alpha_noS4),
+        },
         'scatter_metrics': {
             'drho0_S2_over_S1_at_suppression': drho_scatter_S1_S2,
             'drho0_S6_over_S1': drho_scatter_S1_S6,

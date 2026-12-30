@@ -34,7 +34,7 @@ At $g = 1 - 10^{-10}$, the ratio to the exact asymptotic equals `1.000000000135`
 - **Optical-plasma check (fn [57]):** $\omega_{pl}/(2\pi c) = 5500\text{ cm}^{-1}$ gives $\hbar\omega_{pl} = 0.6819\text{ eV}$ and $C = \epsilon_0 \hbar \omega_{pl}^2 / (4\pi k_B) = 57.764\text{ K/(m}\Omega\cdot\mathrm{cm)}$ (vs printed `~57`, `1.34%`).
 - **Relativistic McKinley–Feshbach (1948) cross sections at 2.5 MeV:** At $E_{\mathrm{disp}} = 10\text{ eV}$ ($15\text{ eV}$, $20\text{ eV}$), $\sigma_{\mathrm{Nd}} = 362.6$ ($219.3$, $148.3$) b ($\alpha Z = 0.438$, $T_{\max} = 131.1\text{ eV}$), $\sigma_{\mathrm{Ni}} = 188.4$ ($120.3$, $86.3$) b ($T_{\max} = 322.1\text{ eV}$), and $\sigma_{\mathrm{O}} = 56.2$ ($36.8$, $27.2$) b ($T_{\max} = 1181.2\text{ eV}$). Note full Dirac–Mott partial waves enhance high-$Z$ Nd relative to the $\mathcal{O}(\alpha Z)$ McKinley–Feshbach formula, confirming Ranna Fig. S4's dominance of heavy Nd/Ni displacements over O.
 
-## 3. Theorem 2 — Scale-Invariant Planckian-Ratio Collapse $\Theta_\rho \equiv \rho_0 / (\partial\rho/\partial T)$
+## 3. Theorem 2 — Multiplicative Conductance Cancellation in $\Theta_\rho \equiv \rho_0 / (\partial\rho/\partial T)$ (Improves Over $\Delta\rho_0$; Inferior to Raw Dose)
 
 Script: `scripts/prove_theorem_2.py` | Output: `data/results_t2.json`
 
@@ -74,17 +74,25 @@ Exact vector-extracted data from `arXiv:2506.09543v1` Fig. S8 (cross-checked aga
 | S6 | 0.00 | 14.11 | 0.9868 | 65.30 | 1.00 | 151.1 | 0.0 | 2.10 |
 | S6 | 5.00 | 3.84 | 1.8985 | 79.30 | 1.21 | 239.4 | 88.3 | 3.53 |
 
-**Key quantitative outcomes (`sigma = 0.08` Tobit censored likelihood):**
+**Key quantitative outcomes (`sigma = 0.08` Tobit censored likelihood) — honest 3-variable comparison:**
 
-- **Dramatic scale collapse:** Raw $\Delta\rho_0$ varies by `9.62x` (`S2`/`S1` at suppression) and `10.40x` (`S6`/`S1`), yielding $R^2_{\mathrm{AG}} = -0.5394$ (LOOCV RMSE `0.2714`). Forming $\Delta\Theta_\rho$ collapses `S2`/`S1` at $T_c < 0.4\text{ K}$ to `1.133x` (`93.81 K` vs `82.77 K`), lifts $R^2_{\mathrm{AG}}$ to `+0.4178` (`+0.5471` excl. `S4`; LOOCV RMSE `0.2098`), and clusters the high-dose ratio $\Theta_\rho/\Theta_\rho(0)$ across **all six films** within `[1.535, 1.763]`. Implied Planckian coefficients are $\alpha_P = 0.602$ (`S1`), `0.307` (`S2`), `0.285` (`S3`), `0.246` (`S6`), `0.203` (`S5`), and `0.150` (`S4`).
-- **Honest model comparison (S4 reversal!):**
-  - On **`dose` (all 6 samples, $n=10$ + 2 censored):** AG Tobit NLL = **`-6.441`** (beats Linear `-5.466`, Sqrt `-5.130`, and crushes `Hyperbolic_DirtyS_EK` `+11.657` by $\Delta\mathrm{NLL} = 18.10$, $\Delta\mathrm{AIC} = 36.2$). Excl. `S4`: Sqrt `-11.161`, AG `-10.758`, Linear `-8.391`, Dirty-$s$/EK `+12.806`.
+- **Exact scope of improvement (strictly relative to $\Delta\rho_0$, NOT better than raw dose):** Algebraic cancellation removes $G(D)$ within a film and between films sharing a common Planckian coefficient $\alpha_P$, reducing the `S2`/`S1` ratio at $T_c < 0.4\text{ K}$ from `9.62x` (`10.40x` `S6`/`S1` in raw $\Delta\rho_0$) to `1.133x` (`93.81 K` vs `82.77 K`) and clustering high-dose $\Theta_\rho/\Theta_\rho(0)$ in `[1.535, 1.763]`. However, implied $\alpha_P = \pi e^{-\gamma} T_{c0}/\Delta\Theta_c$ spans **`0.150` (`S4`) to `0.602` (`S1`)** — a **`4.02x` spread** (`2.97x` excl. `S4`: `0.203–0.602`) — violating a common-$\alpha_P$ assumption. Directly comparing all three AG scaling variables shows that **raw electron dose fits far better than $\Delta\Theta_\rho$**:
+
+| AG scaling variable | $R^2_{\mathrm{AG}}$ (all 6) | Tobit NLL (all 6) | LOOCV RMSE (all 6) | $R^2_{\mathrm{AG}}$ (excl. `S4`) | Tobit NLL (excl. `S4`) |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Raw $\Delta\rho_0$ | `-0.5394` | `+101.34` | `0.2714` | `-1.2044` | `+103.20` |
+| $\Delta\Theta_\rho$ (cancels $G(D)$) | `+0.4178` | `+23.52` | `0.2098` | `+0.5471` | `+4.63` |
+| **Raw dose $D$** | **`+0.7431`** | **`-6.44`** | **`0.1095`** | **`+0.9496`** | **`-10.76`** |
+
+  Thus $\Delta\Theta_\rho$ is **not** a superior single scaling variable across films; its demonstrated gain is strictly relative to raw $\Delta\rho_0$.
+- **Honest model comparison (`S4` reversal!):**
+  - On **`dose` (all 6 samples, $n=10$ + 2 censored):** AG Tobit NLL = **`-6.441`** (beats Linear `-5.466`, Sqrt `-5.130`, and `Hyperbolic_DirtyS_EK` `+11.657` by $\Delta\mathrm{NLL} = 18.10$, $\Delta\mathrm{AIC} = 36.2$). Excl. `S4`: Sqrt `-11.161`, AG `-10.758`, Linear `-8.391`, Dirty-$s$/EK `+12.806`. (Here `1/(1 + x/x_c)` is the $\tilde{g}_0 \to \infty$ asymptotic of Theorem 3's exact dirty-$s$ stiffness ratio.)
   - On **`dTheta_K` (excl. `S4`):** Linear `+4.190` and AG `+4.626` both beat Dirty-$s$/EK `+12.485` by $\Delta\mathrm{NLL} \ge 7.86$.
   - On **`dTheta_K` (all 6, incl. `S4`):** Outlier `S4` (with $\Delta\Theta_\rho = -8.9\text{ K}$ at `0.34 C/cm^2`, missing `0.74 C/cm^2` slope, and $dT_c/dD = -3.93$ vs $-2.06\text{ K/(C/cm}^2)$) induces a convex tail that **reverses** the Tobit ranking (`Dirty-s/EK +12.611` < `Linear +15.513` < `AG +23.518`), even though Dirty-$s$/EK still predicts $T_c/T_{c0} = 0.334$ (`5.5 K`) and $0.307$ (`4.2 K`) at the censored $T_c < 0.4\text{ K}$ points.
 - **Pristine correlations ($n=6$, descriptive only):** $r(\rho_0(0), T_{c0}) = -0.198$, $r(A(0), T_{c0}) = -0.182$, $r(\Theta_\rho(0), T_{c0}) = -0.768$, $r(\delta T_c(0), T_{c0}) = -0.803$.
 - **Finkel'stein 2D localization falsified:** At $d = 5\text{ nm}$, `S1` at `8.0 C/cm^2` has $R_\square = 390.3\text{ }\Omega/\square$ (`gamma = 2.150` from Cervasio $\omega_{pl}$), where Finkel'stein (1987, 1994) predicts $T_c/T_{c0} = 0.9864$ (only `1.36%` suppression vs `> 97.6%` observed). Even at artificially large $\gamma = 5.0$, $R_\square = 390\text{ }\Omega/\square$ gives `0.873`, while pristine `S6` has $R_\square = 1973.6\text{ }\Omega/\square$ (`5.06x` higher) yet retains $T_c = 14.11\text{ K}$.
 
-![Scale-invariant collapse across Ranna S1-S6](figures/fig1_scale_invariant_collapse.png)
+![Conductance-factor cancellation across Ranna S1-S6](figures/fig1_scale_invariant_collapse.png)
 
 ## 4. Theorem 3 — SCTMA Dirty $d$-Wave Superfluid Stiffness and Coupled AG+BKT
 
@@ -125,25 +133,36 @@ SymPy proves two exact identities:
 - Linear ($T_c > 8\text{ K}$: $7.29 + 1750\,\Lambda^{-1}$) and parabolic ($T_c < 8\text{ K}$: $405\sqrt{\Lambda^{-1}}$) fits intersect at $T_c = 8.0\text{ K}$ with `Lambda^-1 = 4.057e-4` vs `3.902e-4 um^-1` (`3.90%` gap, `AUD-09`).
 - Converting via $J_s = \frac{\hbar^2}{2\mu_0 e^2 k_B}\Lambda^{-1}$ gives $J_s(5\text{ K}) = 4.969\text{ K}$ at $T_c = 8.0\text{ K}$, hence $(\pi/2) J_s = 7.805\text{ K} \approx T_c$ (right at the BKT criterion). Fig. 3(h)'s $\Lambda_0^{-1} \in [1.2, 1.9]\times 10^{-3}\text{ }\mu\mathrm{m}^{-1}$ gives $0.9 J_s(0)/T_c \in [1.48, 2.22]$, softer than LSAT-grown films in Wang et al. (`3.01` at $x = 0.175$).
 
-## 6. Theorem 5 — Fisher-Information Identifiability and Optimal Experimental Design
+## 6. Theorem 5 — Fisher-Information Identifiability, True D-Optimal Optimization, Derived Dirty-$s$/EK Model, and Profiled LRT
 
 Script: `scripts/prove_theorem_5.py` | Output: `data/results_t5.json`
 
-Using the 3-parameter physical forward model $\theta = (x_c, \kappa_0^{-1}, \eta)$ at fiducial $(1.0, 1/3.4, 0.10)$ observing $(T_c/T_{c0}, \delta T_c/\delta T_{c0}, \rho_s(0)/\rho_{s0})$ with $\sigma = (0.03, 0.08, 0.04)$:
+We use the 3-parameter forward model $\theta = (x_c, \kappa_0^{-1}, \eta)$ at fiducial $(1.0, 1/3.4, 0.10)$ with $C^1$-smooth monotone cubic (PCHIP) SCTMA interpolation, observing $(T_c/T_{c0}, \delta T_c/\delta T_{c0}, \rho_s(0)/\rho_{s0})$ with $\sigma = (0.03, 0.08, 0.04)$.
 
-| Design | Observables | Rank | $\det\mathcal{I}$ | CR $\sigma(\eta)$ | `Born vs Unit.` ($Z$) | `AG vs AG+BKT` ($Z$) | `AG vs Dirty-s/EK` ($Z$) | `AG vs Inhom.` ($Z$) |
-| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| A (Ranna S1, 4 doses) | $T_c$ | 2 | 0 | $\infty$ | 0.00 | 6.60 | 12.01 | 0.00 |
-| B (8 uniform) | $T_c + \delta T_c$ | 3 | `1.28e12` | 0.0054 | 0.00 | 10.46 | 9.95 | 78.15 |
-| C (8 uniform) | $T_c + \delta T_c + \lambda_0^{-2}$ | 3 | `1.49e12` | 0.0051 | 14.54 | 10.46 | 18.44 | 78.15 |
-| D (8 optimal, $g \le 0.96$) | $T_c + \delta T_c + \lambda_0^{-2}$ | 3 | `2.26e13` | 0.0032 | 12.90 | 9.12 | 23.92 | 122.80 |
+**Physics-derived dirty-$s$ + Emery–Kivelson hypothesis (`H4_DirtyS_EK`):** Under Anderson's theorem for isotropic $s$-wave pairing, nonmagnetic disorder leaves $\Delta_0$ and $T_{\mathrm{MF}} = T_{c0}$ fixed while increasing $\tilde{g}(g) = \tilde{g}_0(1 + g/g_{\mathrm{EK}})$. In the phase-stiffness-limited Emery–Kivelson regime ($\kappa_s = 1$), both $\rho_s(0;g)/\rho_{s0}$ and $T_c/T_{c0}$ follow Theorem 3's exact closed-form integral $r_s(\tilde{g}_0(1+g/g_{\mathrm{EK}}))/r_s(\tilde{g}_0)$ (baseline $\tilde{g}_0 = 2.0$, $g_{\mathrm{EK}} = 0.727$; sensitivity tested over $\tilde{g}_0 \in \{1, 2, 5, \infty\}$). In the dirty limit $\tilde{g}_0 \to \infty$, $r_s(\tilde{g}) \sim \frac{\pi}{2\tilde{g}}$ reduces identically to the hyperbolic form $1/(1 + g/g_{\mathrm{EK}})$ used in Theorem 2. If instead $\kappa_s = T_\Theta(0)/T_{c0} = 3.009$ (Wang et al. `x = 0.175`), $T_c = \min(T_{\mathrm{MF}}, \kappa_s T_{c0} r_s/r_{s0})$ exhibits a flat plateau until $g = 2.662$.
 
-Concentrating doses toward $g \in [0.45, 0.96]$ yields a **`15.15x` D-optimal determinant gain** over uniform spacing. In the unitary limit ($T_{c0} = 14.2\text{ K}$), Hirschfeld–Goldenfeld's crossover temperature $T^* = 0.83\sqrt{\gamma_0 \Delta_0}$ reaches `7.49 K` ($g = 0.05$) to `11.41 K` ($g = 0.50$), providing an additional independent low-$T$ $\Delta\lambda(T) \propto T^2$ vs $T$ vs exponential test.
+**Exact D-optimal dose optimization (endpoint + interior + width-law sensitivity):** Multi-start Fedorov coordinate-exchange (`n_grid = 241`, `24` starts) plus continuous 1D Brent refinement maximizes $\det\mathcal{I}(d)$ for $g_0 = 0$ and 7 irradiated doses in $(0, g_{\max}]$, certified against the Kiefer–Wolfowitz (KW) relaxed approximate optimum ($\max_g \operatorname{tr}(\mathcal{I}^{-1}\mathcal{I}_1(g)) \le 3.005$):
+
+- **Endpoint decomposition (`g_max = 0.96`, unbounded width law):** Moving only the last uniform dose `0.92 -> 0.96` already yields **`10.03x`** over `Design C (<=0.92)`; the legacy hand-picked `Design D` yields **`15.14x`**; and the **true exact D-optimal design** `[0.0, 0.0796, 0.8779, 0.8779, 0.8780, 0.96, 0.96, 0.96]` achieves **`29.01x`** vs `Design C` (**`1.92x`** vs legacy hand-picked, **`2.94x`** vs uniform `[0, 0.96]`, KW D-efficiency **`0.9900`**, KW support `0.080` [21.7%], `0.884–0.892` [40.1%], `0.960` [37.8%]).
+- **Upper dose limit `g_max` sensitivity (unbounded width law):** `0.85 -> 0.59x` vs `C(0.92)` (`3.75x` vs unif. `0.85`); `0.90 -> 1.32x` (`2.89x`); `0.92 -> 2.46x` (`2.71x`); `0.96 -> 29.01x` (`2.94x`); `0.98 -> 417.76x` (`3.93x`).
+- **Width-law sensitivity at `g_max = 0.96`:** Under constant-relative FWHM error (`sigma_w = 0.08 * w`), $\det\mathcal{I}_{\mathrm{opt}}$ drops `57x` to `7.60e11` (`2.01x` vs unif., interior cluster `0.750`, KW eff `0.9970`). Under saturated broadening (`w_sat = 1 + tanh(w - 1) <= 2.0`, matching Ranna Fig. S6's observed range), $\det\mathcal{I}_{\mathrm{opt}}$ drops `334x` to `1.30e11` (`1.70x` vs unif., interior cluster `0.658`, KW eff `0.9998`). Thus the huge determinant gain of `D_opt` is controlled jointly by `g_max` and the diverging $(1-g)^{-3/2}$ derivative of the unbounded width law.
+
+**Directed *profiled* Asimov LRT separations $Z_{\mathrm{prof}}(H_{\mathrm{true}} \to H_{\mathrm{alt}})$** (minimizing $\chi^2$ over all unknown nuisance parameters of $H_{\mathrm{alt}}$: $x_c$, $\kappa_0^{-1}$, $g_{\mathrm{EK}}$, $\eta$, with wide interior bounds `[0.01, 10.0]`):
+
+| Design | Rank | $\det\mathcal{I}$ | CR $\sigma(\eta)$ | `B -> U` | `BKT -> U` | `U -> DS/EK` | `DS/EK -> B` | `DS/EK -> BKT` | `Inh -> U` | Min non-nested |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| A (Ranna S1, 4 doses, $T_c$) | 2 | 0 | $\infty$ | 0.00 | 4.06 | 10.62 | 2.50 | 1.24 | 0.00 | **0.00** |
+| B (8 unif. $\le 0.92$, $T_c+\delta T_c$) | 3 | `1.28e12` | 0.0054 | 0.00 | 8.50 | 9.48 | 3.24 | 1.34 | 78.14 | **0.00** |
+| C (8 unif. $\le 0.92$, $+\lambda_0^{-2}$) | 3 | `1.49e12` | 0.0051 | **13.28** | **8.72** | **14.72** | **5.38** | 4.39 | 78.14 | **4.39** |
+| D$_h$ (legacy hand $\le 0.96$) | 3 | `2.26e13` | 0.0032 | 12.21 | 7.49 | 16.05 | 5.26 | 3.56 | 122.79 | 3.56 |
+| D$_{\mathrm{opt}}$ (KW opt. $\le 0.96$) | 3 | **`4.33e13`** | **0.0030** | 7.06 | 5.74 | 11.71 | 3.27 | 4.98 | **173.69** | 3.27 |
+
+Exact nesting checks confirm $Z_{\mathrm{prof}}(H_2 \to H_3) = Z_{\mathrm{prof}}(H_2 \to H_5) = 0.0000$. Profiling nuisance parameters reduces `Z` substantially relative to fixed-parameter values (legacy `9.11–128.2 sigma` retained only in JSON for transparency and **withdrawn** as model-rejection claims). Crucially, D-optimality for $(x_c, \kappa_0^{-1}, \eta)$ concentrates 6 of 7 irradiated doses at $g \ge 0.878$, raising `Inh -> U` (`173.7`, conditioned on the unbounded width law) while *lowering* `B -> U`, `BKT -> U`, and `DS/EK -> B` relative to uniform `Design C` (`13.28`, `8.72`, `5.38`). Varying $\tilde{g}_0 \in \{1, 2, 5, \infty\}$ shifts `U -> DS/EK` on `D_opt` narrowly across `11.49–11.78 sigma` (`DS/EK -> U`: `10.46–10.76 sigma`). In the unitary limit ($T_{c0} = 14.2\text{ K}$), Hirschfeld–Goldenfeld's crossover $T^* = 0.83\sqrt{\gamma_0 \Delta_0}$ spans `7.49 K` ($g = 0.05$) to `11.41 K` ($g = 0.50$).
 
 ![Transition broadening and Fisher experimental design](figures/fig3_inhomogeneity_and_design.png)
 
 ## 7. Independent ISO C++17 Cross-Check and Dynamic Audit
 
-- **ISO C++17 (`cpp/verify_pc1709.cpp`, `-std=c++17 -O2 -Wall -Wextra -Werror`):** Zero warnings, zero external dependencies, 128-point Gauss–Legendre SCTMA quadrature, deterministic 200,000-trial SplitMix64 LRT MC. All exact comparisons recorded in `data/cpp_crosscheck.json`.
+- **ISO C++17 (`cpp/verify_pc1709.cpp`, `-std=c++17 -O2 -Wall -Wextra -Werror`):** Zero warnings, zero external dependencies, 128-point Gauss–Legendre SCTMA quadrature, golden-section profiling of $g_{\mathrm{EK}}$ on the derived Theorem 3 dirty-$s$/EK model (`T5_gek_star = 0.343971`, `Z_prof = 9.475115`, rel err `2.32e-14`), and deterministic 200,000-trial SplitMix64 LRT MC at $g_{\mathrm{EK}}^*$ (`9.476445`, rel err `0.00014`). All comparisons recorded in `data/cpp_crosscheck.json`.
 - **Dynamic audit (`data/audit_report.json`):** `12` `checked_by_calculation` entries (`6` flagged: `AUD-02`, `AUD-04`, `AUD-05`, `AUD-06`, `AUD-07`, `AUD-11`), zero hardcoded `verified`/`confirmed` booleans, `13` `manual_reading_only` entries.
 - **Tamper & hygiene gates:** `36/36` adversarial tests rejected (`data/tamper_report.json`), literal `exit 2` refusal of `python3 -O` and `PYTHONOPTIMIZE=1`, `PYC_COUNT=0`, `LEAK_HITS=0`, SHA-256 `manifest.json`, double-run byte-identical determinism on Slurm.
